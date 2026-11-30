@@ -877,6 +877,15 @@
         "kind": "reliable",
         "basis": "full_name"
       }
+    ],
+    "2611.37079": [
+      {
+        "researcher_id": "hui-zhang",
+        "display_name": "Hui Zhang",
+        "author": "H. Zhang",
+        "kind": "suspected",
+        "basis": "unconfirmed_alias"
+      }
     ]
   }
 }
