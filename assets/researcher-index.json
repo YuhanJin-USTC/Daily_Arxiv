@@ -886,6 +886,15 @@
         "kind": "suspected",
         "basis": "unconfirmed_alias"
       }
+    ],
+    "2611.41340": [
+      {
+        "researcher_id": "jun-li",
+        "display_name": "Jun Li",
+        "author": "J. Li",
+        "kind": "suspected",
+        "basis": "unconfirmed_alias"
+      }
     ]
   }
 }
