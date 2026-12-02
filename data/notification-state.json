@@ -99574,7 +99574,7 @@
         "last_error": null
       },
       "2612.01243": {
-        "status": "sending",
+        "status": "sent",
         "recipient": {
           "id": "haoji",
           "email": "920123044@qq.com"
@@ -99584,7 +99584,7 @@
         "last_error": null
       },
       "2612.01751": {
-        "status": "sending",
+        "status": "sent",
         "recipient": {
           "id": "haoji",
           "email": "920123044@qq.com"
@@ -99946,7 +99946,8 @@
       ],
       "date": "2026-12-02",
       "site_url": "https://yuhanjin-ustc.github.io/Daily_Arxiv/",
-      "sender": "yhjin1005@qq.com"
+      "sender": "yhjin1005@qq.com",
+      "sent_date": "2026-12-02"
     }
   },
   "resolutions": [],
