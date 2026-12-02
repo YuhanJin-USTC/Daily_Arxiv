@@ -895,6 +895,24 @@
         "kind": "suspected",
         "basis": "unconfirmed_alias"
       }
+    ],
+    "2612.01243": [
+      {
+        "researcher_id": "alexander-pukhov",
+        "display_name": "Alexander Pukhov",
+        "author": "Alexander Pukhov",
+        "kind": "reliable",
+        "basis": "full_name"
+      }
+    ],
+    "2612.01751": [
+      {
+        "researcher_id": "ping-zhu",
+        "display_name": "Ping Zhu",
+        "author": "Ping Zhu",
+        "kind": "reliable",
+        "basis": "full_name"
+      }
     ]
   }
 }
