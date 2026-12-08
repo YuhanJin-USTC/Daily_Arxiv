@@ -913,6 +913,15 @@
         "kind": "reliable",
         "basis": "full_name"
       }
+    ],
+    "2612.08394": [
+      {
+        "researcher_id": "alexander-pukhov",
+        "display_name": "Alexander Pukhov",
+        "author": "Alexander Pukhov",
+        "kind": "reliable",
+        "basis": "full_name"
+      }
     ]
   }
 }
