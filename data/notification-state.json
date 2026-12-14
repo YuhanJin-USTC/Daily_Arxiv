@@ -127167,7 +127167,7 @@
         "last_error": null
       },
       "2612.18008": {
-        "status": "sending",
+        "status": "sent",
         "recipient": {
           "id": "xuanwu",
           "email": "xuanw@mail.ustc.edu.cn"
@@ -127177,7 +127177,7 @@
         "last_error": null
       },
       "2612.18005": {
-        "status": "sending",
+        "status": "sent",
         "recipient": {
           "id": "xuanwu",
           "email": "xuanw@mail.ustc.edu.cn"
@@ -128037,7 +128037,8 @@
       ],
       "date": "2026-12-14",
       "site_url": "https://yuhanjin-ustc.github.io/Daily_Arxiv/",
-      "sender": "yhjin1005@qq.com"
+      "sender": "yhjin1005@qq.com",
+      "sent_date": "2026-12-14"
     }
   },
   "resolutions": [],
