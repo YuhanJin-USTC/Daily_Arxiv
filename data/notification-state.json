@@ -134960,13 +134960,13 @@
         "last_error": null
       },
       "2612.21491": {
-        "status": "pending",
+        "status": "sending",
         "recipient": {
           "id": "shifengjia",
           "email": "jiashifeng@mail.ustc.edu.cn"
         },
-        "attempts": 0,
-        "batch_id": null,
+        "attempts": 1,
+        "batch_id": "f07fefe428973a66187e8eeb7b09632c",
         "last_error": null
       }
     },
@@ -135591,6 +135591,15 @@
       "site_url": "https://yuhanjin-ustc.github.io/Daily_Arxiv/",
       "sender": "yhjin1005@qq.com",
       "sent_date": "2026-12-15"
+    },
+    "f07fefe428973a66187e8eeb7b09632c": {
+      "recipient_id": "shifengjia",
+      "paper_ids": [
+        "2612.21491"
+      ],
+      "date": "2026-12-15",
+      "site_url": "https://yuhanjin-ustc.github.io/Daily_Arxiv/",
+      "sender": "yhjin1005@qq.com"
     }
   },
   "resolutions": [],
