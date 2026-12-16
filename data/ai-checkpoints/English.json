@@ -15,5 +15,43 @@
       "structure.py": "89d66dbc153d12de5372060fde36551108d45821c890f1d3675da4d478cc24ee"
     }
   },
-  "records": {}
+  "records": {
+    "2612.24530": {
+      "summary_sha256": "5b28ac89c63192b59606abaf93414f39bfd49feb8942051a4c39a87eadbe8e49",
+      "source_sha256": "f55bdac1ae2da28c671ccbffe630c78adc276d35eca872ec88f28f1fe66ad217",
+      "raw_sha256": "c821a6c189ad26d4f665801c86261898c02ce43f89e527301aeb25a6bb573d38",
+      "AI": {
+        "tldr": "The paper shows that gyrotaxis and gravitactic bias cause motile Chlamydomonas reinhardtii to form asymmetric, complementary ring-like accumulations in steady axisymmetric Taylor vortex flow, whereas immotile cells remain homogeneous; simulations and phototaxis experiments explain the symmetry breaking.",
+        "motivation": "To understand how the balance between gravitational aligning torque and viscous torque from local flow shapes the spatial distribution of swimming microalgae in vortical flows relevant to marine environments.",
+        "method": "The authors studied Chlamydomonas reinhardtii in steady, axisymmetric Taylor vortex flow, imaged distribution via laser-induced chlorophyll fluorescence, compared motile and immotile cells, and used one-way coupled stochastic particle simulations with altered gravity orientation and swimming speed; radial green-light illumination introduced a phototactic bias.",
+        "result": "Immotile algae remained homogeneously distributed, while motile cells accumulated in pronounced rings. Adjacent counter-rotating vortices produced complementary, asymmetric patterns, which simulations reproduced. Rotating gravity to lie in the mirror plane made the patterns mirror-symmetric, and radial green light partially restored symmetry. Reducing swimming speed suppressed cross-streamline drift, sharpened rings, and produced additional rings near cylinder walls while complementarity persisted.",
+        "conclusion": "Vortical flows actively shape microalgal spatial dynamics, with gravitactic bias driving symmetry breaking; this has implications for how motile microalgae distribute in vortical marine environments."
+      },
+      "topic_provenance": {
+        "profile": {
+          "model": "deepseek-flash",
+          "base_url": "https://api.deepseek.com",
+          "reasoning_effort": "max",
+          "max_tokens": 393216,
+          "context_window": "1M"
+        },
+        "prompt_sha256": {
+          "system.txt": "f4bfa3e128110e5d0cd74d7c9e573e02f309ddc31597886a865576fe90c8a8b3",
+          "template.txt": "5f26af098e985001388af71aa28a1fff1fc6c2ce8e6afccddcbab40178832dbc",
+          "structure.py": "89d66dbc153d12de5372060fde36551108d45821c890f1d3675da4d478cc24ee",
+          "english_topics": "d1dc6be859bf6f40ee8e92e34139f2d68846b63fa9df5e19b2ea0510bc739e83"
+        }
+      },
+      "topics": {
+        "keywords": [
+          "gyrotaxis",
+          "Taylor vortex flow",
+          "Chlamydomonas reinhardtii",
+          "phototaxis",
+          "stochastic particle simulations"
+        ],
+        "laser_plasma_keywords": []
+      }
+    }
+  }
 }
