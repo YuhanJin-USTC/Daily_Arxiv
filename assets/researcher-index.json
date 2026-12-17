@@ -981,6 +981,22 @@
         "kind": "reliable",
         "basis": "full_name"
       }
+    ],
+    "2612.26872": [
+      {
+        "researcher_id": "john-palastro",
+        "display_name": "John P. Palastro",
+        "author": "J. P. Palastro",
+        "kind": "suspected",
+        "basis": "unconfirmed_alias"
+      },
+      {
+        "researcher_id": "jorge-vieira",
+        "display_name": "Jorge Vieira",
+        "author": "J. Vieira",
+        "kind": "reliable",
+        "basis": "confirmed_alias"
+      }
     ]
   }
 }
