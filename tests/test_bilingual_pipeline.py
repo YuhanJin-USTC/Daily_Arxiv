@@ -463,6 +463,38 @@ class BilingualTests(unittest.TestCase):
             (self.source / f"data/{DAY}_AI_enhanced_English.jsonl").exists()
         )
 
+    def test_old_prompt_checkpoint_blocks_paid_work_only_when_records_remain(self):
+        self.raw([paper()])
+
+        def interrupt(items, language, progress):
+            raise EnhancementError(
+                "Synthetic failure", {**items[0], "AI": {"tldr": "Retained"}}
+            )
+
+        for language in ("English", "Chinese"):
+            self.language(language, interrupt)
+            path = self.source / f"data/ai-checkpoints/{language}.json"
+            checkpoint = json.loads(path.read_text())
+            hashes = checkpoint["provenance"]["prompt_sha256"]
+            for key in ("english", "chinese"):
+                del hashes[key]
+            write_json(path, checkpoint)
+            before = path.read_bytes()
+            generator = Mock()
+            with (
+                self.subTest(language=language),
+                self.assertRaisesRegex(ValueError, "prompt changed"),
+            ):
+                stage_language(self.source, self.output(), language, generator)
+            generator.assert_not_called()
+            self.assertEqual(path.read_bytes(), before)
+
+            write_json(path, {**checkpoint, "records": {}})
+            self.language(language)
+            saved = json.loads(path.read_text())
+            self.assertEqual(saved["provenance"], generation_provenance())
+            self.assertEqual(saved["records"], {})
+
     def test_checkpoint_rejects_wrong_prompt_model_source_language_abstract(self):
         self.raw([paper()])
 

@@ -30,9 +30,17 @@ The three retired workflow definitions are preserved byte for byte in [workflow-
 
 ## Configuration and model limits
 
-The official documentation on 2026-10-21 maps `deepseek-flash` to DeepSeek-V4.1-Flash-1017. The release announcement reports benchmarks above V4 Pro; this does not guarantee superiority on every paper. Thinking uses `reasoning_effort=max`. `max_tokens=393216` permits up to 384K tokens including reasoning and final output. The model's context capacity is 1M; there is no invented `context_length` API parameter. Abstracts are not truncated, padded, or automatically replaced with full-text PDFs.
+On 2026-12-17, the [official model list](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/) mapped `deepseek-flash` to DeepSeek-V4.1-Flash-1214. The alias follows DeepSeek's updates. The [V4.1 Flash announcement](https://api-docs.deepseek.com/zh-cn/news/news260910/) reports higher benchmark performance than V4 Pro. Those benchmarks do not measure the quality of bilingual physics summaries.
 
-JSON mode avoids forced `tool_choice`, unsupported in thinking mode. Invalid/truncated/refused output cannot publish. Temperature and penalties are not treated as reasoning-strength controls. SDK transient retries remain bounded; 401/403 do not enter schema retries. Timeout is 1,800 seconds per request; workflows allow up to six hours. Prefer per-day historical jobs at maximum reasoning.
+The shared TOML profile enables thinking with `reasoning_effort=max`. The 393,216-token limit (384K) covers reasoning and final output together. The model provides the 1M context window automatically. Requests leave `top_p` at its default of 1.0. In thinking mode, DeepSeek ignores `temperature`, `frequency_penalty` and `presence_penalty`. The read timeout remains 1,800 seconds. Authentication and provider errors stop the batch after any applicable SDK retries.
+
+## Academic summaries and recovery
+
+The system message defines the language, evidence rules and annotated JSON output format. Each card requests one sentence. The four detail fields retain reported methods, controls, quantitative comparisons, uncertainties and limits where available. The user message carries the full abstract in a JSON record. Only eligible English requests include a title for keyword selection. The pipeline does not fetch the full paper or use search tools for generation.
+
+A repair keeps the abstract intact and includes accepted values in a separate `retained_fields` object. The system message names the missing fields. The application preserves accepted values even if a repair tries to change them. An empty final response, refusal or truncated generation blocks publication. Reasoning stays out of the saved record.
+
+Alongside the source file hashes, `prompt_sha256` binds rendered initial and repair messages using fixed placeholders for both languages. The `english_topics` digest also covers the keyword instructions and title. Before switching profiles or prompts, inspect `data/ai-checkpoints/English.json` and `data/ai-checkpoints/Chinese.json` on the data branch. Empty daily checkpoints initialize with the new provenance. Any incompatible saved record stops that language before paid requests. Preserve the checkpoint and resolve it under the original configuration and prompts. Published records stay unchanged.
 
 Sources: [model limits](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/), [release log](https://api-docs.deepseek.com/zh-cn/updates/), [thinking](https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/), [JSON output](https://api-docs.deepseek.com/zh-cn/guides/json_mode/), [Chat API](https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/), [GitHub Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 

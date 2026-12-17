@@ -169,18 +169,6 @@ class EnhancementResult:
         return not self.missing
 
 
-def repair_content(summary, language, fields):
-    return summary + (
-        "\n\nRepair the structured analysis above. Return a JSON object "
-        "with all five required fields as non-empty strings in " + language + ". "
-        "Copy the retained fields exactly; generate only these missing/invalid "
-        "fields: " + ", ".join(missing_fields(fields)) + ". "
-        "Use only information supported by the abstract; state limitations "
-        "explicitly rather than inventing results. Retained fields (JSON):\n"
-        + json.dumps(fields, ensure_ascii=False)
-    )
-
-
 def enhance_fields(
     chain,
     summary,
@@ -205,10 +193,9 @@ def enhance_fields(
         return EnhancementResult(fields, 0, topics=topics)
     error_type = None
     for attempt in range(1, max_attempts + 1):
-        content = summary
+        values = {"language": language, "content": summary}
         if attempt > 1 or fields:
-            content = repair_content(summary, language, fields)
-        values = {"language": language, "content": content}
+            values["retained_fields"] = fields.copy()
         if topics_enabled:
             values["topic_title"] = topic_title
         try:

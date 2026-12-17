@@ -1,4 +1,2 @@
-Please analyze the following abstract of papers. 
-
-Content:
+Prepare the requested analysis from this JSON record.
 {content}

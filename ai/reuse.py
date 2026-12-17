@@ -64,39 +64,31 @@ class SuccessfulSummaries:
 def generation_provenance(config=None, *, topics_enabled=False):
     from pathlib import Path
 
-    from .config import settings
+    from .config import LANGUAGES, settings
+    from .deepseek import load_prompts, summary_messages
 
     if config is None:
         config = settings()
     root = Path(__file__).resolve().parent
-    provenance = {
-        "profile": config["deepseek"],
-        "prompt_sha256": {
-            name: digest(root / name)
-            for name in ("system.txt", "template.txt", "structure.py")
-        },
-    }
-    if topics_enabled:
-        from .deepseek import summary_messages
-        from .structured_output import repair_content
+    system, template = load_prompts()
 
-        system = (root / "system.txt").read_text(encoding="utf-8")
-        template = (root / "template.txt").read_text(encoding="utf-8")
-        abstract = "{abstract}"
-        contents = (abstract, repair_content(abstract, "English", {"tldr": "{tldr}"}))
+    def prompt_digest(language, **options):
+        # Bind both request paths without including paper-specific data.
+        values = {"language": language, "content": "{abstract}", **options}
+        repair = {**values, "retained_fields": {"tldr": "{tldr}"}}
         messages = [
-            summary_messages(
-                system,
-                template,
-                {
-                    "language": "English",
-                    "content": content,
-                    "topic_title": "{title}",
-                },
-            )
-            for content in contents
+            summary_messages(system, template, request) for request in (values, repair)
         ]
-        provenance["prompt_sha256"]["english_topics"] = hashlib.sha256(
+        return hashlib.sha256(
             json.dumps(messages, ensure_ascii=False).encode("utf-8")
         ).hexdigest()
-    return provenance
+
+    hashes = {
+        name: digest(root / name)
+        for name in ("system.txt", "template.txt", "structure.py")
+    }
+    for language in LANGUAGES:
+        hashes[language.lower()] = prompt_digest(language)
+    if topics_enabled:
+        hashes["english_topics"] = prompt_digest("English", topic_title="{title}")
+    return {"profile": config["deepseek"], "prompt_sha256": hashes}
