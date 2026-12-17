@@ -143110,7 +143110,7 @@
         "last_error": null
       },
       "2612.26872": {
-        "status": "sending",
+        "status": "sent",
         "recipient": {
           "id": "shifengjia",
           "email": "jiashifeng@mail.ustc.edu.cn"
@@ -143809,7 +143809,8 @@
       ],
       "date": "2026-12-17",
       "site_url": "https://yuhanjin-ustc.github.io/Daily_Arxiv/",
-      "sender": "yhjin1005@qq.com"
+      "sender": "yhjin1005@qq.com",
+      "sent_date": "2026-12-17"
     }
   },
   "resolutions": [],
