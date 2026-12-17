@@ -98,9 +98,22 @@ class RecoveryTests(unittest.TestCase):
         result = enhance_fields(chain, "abstract", "Chinese")
         self.assertEqual(result.fields, GOOD)
         self.assertEqual(result.attempts, 2)
-        retry = chain.invoke.call_args.args[0]["content"]
-        self.assertIn("missing/invalid fields: conclusion", retry)
-        self.assertIn(json.dumps(FOUR, ensure_ascii=False), retry)
+        retry = chain.invoke.call_args.args[0]
+        self.assertEqual(
+            retry,
+            {"content": "abstract", "language": "Chinese", "retained_fields": FOUR},
+        )
+
+    def test_empty_first_response_still_requests_repair_with_the_original_abstract(
+        self,
+    ):
+        chain = Mock()
+        chain.invoke.side_effect = [{}, GOOD]
+        result = enhance_fields(chain, "abstract", "English")
+        self.assertEqual(result.fields, GOOD)
+        initial, retry = (call.args[0] for call in chain.invoke.call_args_list)
+        self.assertEqual(initial, {"content": "abstract", "language": "English"})
+        self.assertEqual(retry, {**initial, "retained_fields": {}})
 
     def test_direct_pydantic_validation_error_recovers_partial_input(self):
         try:

@@ -26,9 +26,10 @@ languages = ["English", "Chinese"]
 categories = ["physics.plasm-ph", "physics.acc-ph", "physics.optics", "physics.flu-dyn", "physics.atom-ph", "physics.comp-ph"]
 
 [tool.daily_arxiv.deepseek]
-# Official settings checked 2026-10-21; credentials only use OPENAI_API_KEY.
+# deepseek-flash served V4.1-Flash-1214 on 2026-12-17. Use OPENAI_API_KEY.
 model = "deepseek-flash"
 base_url = "https://api.deepseek.com"
+thinking = "enabled"
 reasoning_effort = "max"
 max_tokens = 393216
 context_window = "1M"
