@@ -997,6 +997,15 @@
         "kind": "reliable",
         "basis": "confirmed_alias"
       }
+    ],
+    "2612.27235": [
+      {
+        "researcher_id": "qing-jia",
+        "display_name": "Qing Jia",
+        "author": "Qing Jia",
+        "kind": "reliable",
+        "basis": "full_name"
+      }
     ]
   }
 }
