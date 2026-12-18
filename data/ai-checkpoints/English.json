@@ -5,14 +5,17 @@
     "profile": {
       "model": "deepseek-flash",
       "base_url": "https://api.deepseek.com",
+      "thinking": "enabled",
       "reasoning_effort": "max",
       "max_tokens": 393216,
       "context_window": "1M"
     },
     "prompt_sha256": {
-      "system.txt": "f4bfa3e128110e5d0cd74d7c9e573e02f309ddc31597886a865576fe90c8a8b3",
-      "template.txt": "5f26af098e985001388af71aa28a1fff1fc6c2ce8e6afccddcbab40178832dbc",
-      "structure.py": "89d66dbc153d12de5372060fde36551108d45821c890f1d3675da4d478cc24ee"
+      "system.txt": "ca15834caba6ae794ec8bcf0495501ff086d4e87e72fd15d7a2b177cedebd3f9",
+      "template.txt": "e2c16f46a48d1d0f66863c163c9d8ebadd93e3e3ca95d14c7f9383c9a408dd9d",
+      "structure.py": "82565065478685dbfc0cfca8dc01d5f1cbc380952aca7d917e8e979bae6bb53c",
+      "english": "4dc3b0de75adb508e8197ac205f7c41ad16330c5041f094a73110005761c8400",
+      "chinese": "767d810526bfe9d3ff50388df9c93c2235d2b1745afbcd3d1bf4fab74c7914a9"
     }
   },
   "records": {}
