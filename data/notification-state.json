@@ -146807,7 +146807,7 @@
         "last_error": null
       },
       "2612.27235": {
-        "status": "sending",
+        "status": "sent",
         "recipient": {
           "id": "haoji",
           "email": "920123044@qq.com"
@@ -147474,7 +147474,8 @@
       ],
       "date": "2026-12-18",
       "site_url": "https://yuhanjin-ustc.github.io/Daily_Arxiv/",
-      "sender": "yhjin1005@qq.com"
+      "sender": "yhjin1005@qq.com",
+      "sent_date": "2026-12-18"
     }
   },
   "resolutions": [],
