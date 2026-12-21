@@ -1006,6 +1006,15 @@
         "kind": "reliable",
         "basis": "full_name"
       }
+    ],
+    "2612.31004": [
+      {
+        "researcher_id": "zheng-gong",
+        "display_name": "Zheng Gong",
+        "author": "Z. Gong",
+        "kind": "suspected",
+        "basis": "unconfirmed_alias"
+      }
     ]
   }
 }
