@@ -43550,6 +43550,746 @@
         "English": "complete",
         "Chinese": "complete"
       }
+    },
+    "2612.39495": {
+      "date": "2026-12-24",
+      "summary_sha256": "87ef6274a8e0910bac667e71d9e9de3d53003e7f1cc42b2c84694f986ca83213",
+      "source_sha256": "4a21630466238bee31d8c0cbfea2501449bf11f0ba920005f7e230eaf234cabd",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39234": {
+      "date": "2026-12-24",
+      "summary_sha256": "430411630f3aa4114184a95c5de4e7ca8671a7f63d8b8c555b46099d5c35e344",
+      "source_sha256": "dab2eaa353bd3bfd53ec29d2d985198db54d80a4c4a11684faeecbdedf0f901c",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38486": {
+      "date": "2026-12-24",
+      "summary_sha256": "dbc945367318577fa6207112a994847172958b91ac5075526a80621f5f70aab6",
+      "source_sha256": "340989371f9de630a9ceeaacfc4d99cf94fef153ecd6ce69f398a5dc7eccde8c",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38450": {
+      "date": "2026-12-24",
+      "summary_sha256": "4c29afe4843ee427f2c0ae9216b09be2ef5a9e3b6b06cfac7bda95a9d0c65385",
+      "source_sha256": "546207bd013260671457e04d69387960bfb8f93e5a705cef07397db7d503657a",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.37947": {
+      "date": "2026-12-24",
+      "summary_sha256": "efd8f17f8f63d87962a5c4404f717d2be2af8734c16e3a188b84c59cd3c7aaf8",
+      "source_sha256": "89a601a13488cf64837bd96d8e651581ec2f61f12ddef31b1fda71776c9f0265",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.37922": {
+      "date": "2026-12-24",
+      "summary_sha256": "73e6efe22cd6252a558ca8ec055a85b359a229efbb2b657b5697c67f1ba1993c",
+      "source_sha256": "e4400bfbd199b338fb60f147230f35be444f03a1d37ce62e395048601e37027a",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39247": {
+      "date": "2026-12-24",
+      "summary_sha256": "5e2080b7dbb73b7933e52f53b4492cf9748ca5c5002a1c8255a0d94a45cfb17b",
+      "source_sha256": "0fe7ae77dad98db2301e467aec34ff0219f83f6b7bb35e18d2eef6e23a98c00f",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38853": {
+      "date": "2026-12-24",
+      "summary_sha256": "1b4899ea8de1b8f0ed80c3e784a2f49253ce9a9bfad8ab2a7d309e52a53911a2",
+      "source_sha256": "460c5242d20d3733ca87522e836216b2fc782e6c5468b9de3f5d876fdb452951",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38708": {
+      "date": "2026-12-24",
+      "summary_sha256": "0d8b815184d58c6cad66a11c91167e33e4e2151e79298ddf46b26c01c770631b",
+      "source_sha256": "dc1c5b24946c797612ac81474fd002241443d91392479c9d83035b7dab20ffbd",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38054": {
+      "date": "2026-12-24",
+      "summary_sha256": "2eeb62d426e2d1511b372775451692c4df7a2aa59f3aad8f50f1d36e0afd860b",
+      "source_sha256": "615e009032d3090fdd35aeb3e9ef2dba07343bf9b773a7cb91192e98443d359c",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39314": {
+      "date": "2026-12-24",
+      "summary_sha256": "4be7809772095779b50dc669cac00b3cd55732f23fee8a76724b26b4a6e42f2b",
+      "source_sha256": "8783e51a117bbdaeecd3da0cdedc6c631bbd1a818181b3f6cb56a46d74dee692",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38741": {
+      "date": "2026-12-24",
+      "summary_sha256": "797aca2ff114842aa5faf4d91fbe0a1cbbf9d5fcab15ce9221ee30c7e3a17ab7",
+      "source_sha256": "617194e7416f91c482856fcc9a661e2778cc7e4a161f459ddc744cdb048372b4",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38612": {
+      "date": "2026-12-24",
+      "summary_sha256": "56de383391ccbf6261d58fce5345553540eb44054b78882413fc0350ac71ea2f",
+      "source_sha256": "870c7e69c1f03e553e0614a991e49b04a6abfcd77daea2016a4ba2df604a70e9",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38513": {
+      "date": "2026-12-24",
+      "summary_sha256": "4e6cd976e4826df2dd440d186447b28dd7878293b3eb20c562bc66179aeea714",
+      "source_sha256": "54b8d32588db4bd16a29ab4b94a02bd2a72ffe0b2db66778783326e8b2b58bfe",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38509": {
+      "date": "2026-12-24",
+      "summary_sha256": "299a2047f3b4bc6dbb0a41a112c328089625d14d6985c46a26bd5d61ff1a6531",
+      "source_sha256": "4af5a5162ee54037ab8f2dad830c44a0c1aaef54b6ff86235d33877f7456f6f5",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38392": {
+      "date": "2026-12-24",
+      "summary_sha256": "7c84cc00cb78e3fd9c2f0832cd126a4f19d2aac1f70bf71f4d2b416b4fa5c363",
+      "source_sha256": "70e374105187c4e653843ea07cf406eff0d2605ecf247d9cfdbecf6765afb377",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38265": {
+      "date": "2026-12-24",
+      "summary_sha256": "2577ba0d6b62f5b8addbb4d8bb9becac5520a6bc5c037dbb8e3ac2e98186d0ed",
+      "source_sha256": "833bceb3b56915b4a6f2bad9601f78c8c16c6ba0c2eb5724aefcb76549e34427",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38263": {
+      "date": "2026-12-24",
+      "summary_sha256": "cd47be6891e4a71c5e1157da6cf35683ee0e77c6fd208f0f273028211d37662a",
+      "source_sha256": "ef1fbf5acb0cc6e72d381678305bda704202d2f2867a0122c427ed9dde23409b",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38257": {
+      "date": "2026-12-24",
+      "summary_sha256": "bb3353683a4960347407eba97d9868154597292d102cf82cb5806b2e6ca30617",
+      "source_sha256": "df3d5566129295001a27689c96638b09c0ba0611a720bcb51e4b92dbf44cf04e",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39340": {
+      "date": "2026-12-24",
+      "summary_sha256": "32ddf92a87bf12a6cd63e61e72c053e2a3e0eba9832cbbabd128d78c5fb09df0",
+      "source_sha256": "0b140f93d9340b060f4c4cbfb2476392a5145b013879023b4dc5c79fa7f5f507",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39244": {
+      "date": "2026-12-24",
+      "summary_sha256": "62fc9a6f0729b6eb0abd4551c167d05bcec49aaa3c71810d0d7b112128b31f80",
+      "source_sha256": "5896cf87a598755cf1a148063d795ece3d303faa71d1019fe9e48cab598709e9",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39112": {
+      "date": "2026-12-24",
+      "summary_sha256": "580d8e74e7ebdbff887ae45236ea17909b6cab195ea6e540d8e190b281fd95a5",
+      "source_sha256": "a0902344350a2b0674c8d4a13a1d5cb6896c2d0fef2001258ddbf00e55fa874c",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39107": {
+      "date": "2026-12-24",
+      "summary_sha256": "a3460e4a6816c4a99ed4c1b204689e545cd1ed5c45c39fe1702060948d5e5e8d",
+      "source_sha256": "e8b52378028c2e442c3c37301f4fd9e446d90317785ba24bad3bb6d2b9ad0a19",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38734": {
+      "date": "2026-12-24",
+      "summary_sha256": "a314a711fbc5df4826ca44ad693611c972af5a8c74fdbf673755bb8c3a72f9aa",
+      "source_sha256": "ae2b4444a2e6efa7240b7b753a13a983dcb60ddb7f76ab368e55ffcc7928990d",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38492": {
+      "date": "2026-12-24",
+      "summary_sha256": "b02cf3e7f7716c1a6260623bce9da333a709919c33a60499964ff705026bd789",
+      "source_sha256": "1bf5a2b6eeafbb2a2edbff2da43a867b281f7b478345ae21577c7ce6e0315a3e",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38124": {
+      "date": "2026-12-24",
+      "summary_sha256": "89e454cdd1b7c1575174977bb0e8330d980afa3b5dd3109239154a8064e1ebfa",
+      "source_sha256": "c6d2d8c3c035dfdce84528f1333bd7ab4774582132d1dc6d5217da0a6523b2f6",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.37931": {
+      "date": "2026-12-24",
+      "summary_sha256": "aba50e4aa5e304dc052895bbca28222216b50549593b96f9c0feee3d82b397b7",
+      "source_sha256": "6f012e562a280c91b64d3a94afab880b67f568878f92a820b2a90dd12e3cab1f",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.37806": {
+      "date": "2026-12-24",
+      "summary_sha256": "5938780a2c516080a14f27632b1fc01148545c624cc73177454309e4a2927fd2",
+      "source_sha256": "deae0e1744a50a3e9d35071ee154f132d8dfafd539c5b24f108213d1dc659a68",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.37793": {
+      "date": "2026-12-24",
+      "summary_sha256": "082b401a67008c399f1110321515b23924220d06b56e726ffc0b558a08761a42",
+      "source_sha256": "e7f2746ab85f844127006f77107c05b4014f9e601286f237698579ee4a40783b",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39678": {
+      "date": "2026-12-24",
+      "summary_sha256": "af393dafb8c47c4d7711beed36eedac5f0b7e5a4c0662c70a6812eb3c68732cb",
+      "source_sha256": "083c61275d8548bdc6844ee9e544dee2e95be779d678c90a2fbe723c4c73ae90",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39178": {
+      "date": "2026-12-24",
+      "summary_sha256": "a4d0d31201e01a314d4a3845e914773d8603e11b15103100bcbb56803438a3ee",
+      "source_sha256": "aa5d5e634780c55d33b19544dae2bae06e7a88c41f22f77e6749b127e740095e",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39099": {
+      "date": "2026-12-24",
+      "summary_sha256": "70729409d6754260df9060f50141b5cd960956bb6de7e640b4d40d592e0b9c97",
+      "source_sha256": "250f50cc3eb5250cdffcde58912fd60fc22905bdc29124d6c6c780b0e62c8230",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39044": {
+      "date": "2026-12-24",
+      "summary_sha256": "850b5d17d663e896e46861973ccc02baef2adedfa855b7e01ca06e3e26980733",
+      "source_sha256": "4467ccdf10352720846000dcf615971a998c7ed6205df261b7f043fde3544a60",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38923": {
+      "date": "2026-12-24",
+      "summary_sha256": "23c65249ec8d2752cd7ebfaebb23b22ff7cae8450c63830626c308abd4381747",
+      "source_sha256": "0091e7f9fc745f24e93e38819e9608eb8d40bb96cfb8f901fbde907450761968",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38832": {
+      "date": "2026-12-24",
+      "summary_sha256": "192c8581b622a04c2e74b6bcc76eb0e506dd10a887a4e318e152adf042c9a0ef",
+      "source_sha256": "144fa33df879e960803b690ee10eb6a9cfa2cc747049d77f9c210344460af60c",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38622": {
+      "date": "2026-12-24",
+      "summary_sha256": "5041e65f76ec2674c29d0154ce34e715a1049d7fc68da464bdf538ed47888c70",
+      "source_sha256": "c6e79703e203452d58aa49e65fdc25ac99e39091eae9a2a14ca8f8603fb0f9b1",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38438": {
+      "date": "2026-12-24",
+      "summary_sha256": "348f378ee8ab1109136ac26196bd4c6f3a416e40214f5556f02cd062aace6d75",
+      "source_sha256": "4ab9831826ef5f3fe4dd2c548d02e5a4cf291b0db66d2f3c17ee10bc6bc338fa",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.37924": {
+      "date": "2026-12-24",
+      "summary_sha256": "66f667bd79a339b0377b51828c6ada051f33316bc7ccce0e2363834306e0eb7f",
+      "source_sha256": "4b16016bffe4f2158c5fb7cbfc15feef600a428d80a317cb1f87f84ffdab2ab3",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39421": {
+      "date": "2026-12-24",
+      "summary_sha256": "e553db788384955ea42d33303069f45fabc7814c1cdf4024cdcb362b08097d7f",
+      "source_sha256": "243a5060b5341e9f703f49727d67cb10577439246962b20e44357f5cb21b9f62",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39386": {
+      "date": "2026-12-24",
+      "summary_sha256": "4ca1fae0698677577b7464a2548ad24ebe63cd74d7d0119b208d4381edca695c",
+      "source_sha256": "406b724663d3b3f2f6c8a6910d221a7d0e9edac8903393fce93a49667d0e2f18",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38269": {
+      "date": "2026-12-24",
+      "summary_sha256": "d92f21860093a3afa03c0a3b94f21354f2c8dd76dea709870292add8b3b2448d",
+      "source_sha256": "5541c40989a2be29088469061d2b565f8d3a988e309fef3137acba94232bcd25",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.37994": {
+      "date": "2026-12-24",
+      "summary_sha256": "c778678bc0abdd10ff7a63cba5882c6946a5c7cd8deead92969e21647ddbb022",
+      "source_sha256": "cd5a6aa28fd04f19cfd90ac6769626fc72ae2b214241466b247354a0385f84bb",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.37983": {
+      "date": "2026-12-24",
+      "summary_sha256": "7dc963388b33513281d8839ea74933f74282fe5c7dd37b004919e24a2fdff00b",
+      "source_sha256": "1f2052a3b137dffaa7443207264d5a5ec9db3339d0c784d5bd183aff3b2b71e6",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.37859": {
+      "date": "2026-12-24",
+      "summary_sha256": "8aaeafb2192c0f464ac6ac16827d2c86afa2ffdf2eb99a9988a974fe0909a53b",
+      "source_sha256": "cbc30fc7a9896b933c697074825989c154618434e000b184a5480af049bf7782",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39695": {
+      "date": "2026-12-24",
+      "summary_sha256": "48b5098cc14eb2de1e79ce24348550162d8b7f6fafd7189a77c84c62a59d711b",
+      "source_sha256": "a82e8342406112199b953acf3440ec1f402f95f0d2d386f6bc41d896aaa6b3dd",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39614": {
+      "date": "2026-12-24",
+      "summary_sha256": "3cd3c700cf237bae9285e48d6f1e644647b05502d7f870c09b0ca7733b13779c",
+      "source_sha256": "4e4fbf0ed3e0170c6c44cf64ff960a8e83b22eb4492056fee0f805284b6783fc",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39514": {
+      "date": "2026-12-24",
+      "summary_sha256": "776a26382cfb0b0c53209131cf9acdecbb171798f3d1f37e99f5caac702e6b44",
+      "source_sha256": "20323c47f4ba4adfb16183f3d2ab08a237a9c0289e1b04b0cea95f7254c4d678",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39437": {
+      "date": "2026-12-24",
+      "summary_sha256": "0cfe33f826011af121175997bfcb23d104d70ac9378865c10c63ec6860b543fd",
+      "source_sha256": "2e031ffeb39028ea06b5c853176b7883f19a8828fe7c243225bc17c010244b92",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39338": {
+      "date": "2026-12-24",
+      "summary_sha256": "30baa4eec7ea9333a322985b623694a5b1825c8c94b89b35b8f66109bb807b7d",
+      "source_sha256": "48847cb644ccf08b31bddfec1c3d2f11318ea12eea88c042751f62d225057935",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39203": {
+      "date": "2026-12-24",
+      "summary_sha256": "a13bbf603f895b24d028036dbd0fed8fbeb5fbd6001c5aa09c4444b74adc2e6c",
+      "source_sha256": "616efd0ece479e1fc5db144aa0bb913943a459d8ce4707c56bada5d4d95be850",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39057": {
+      "date": "2026-12-24",
+      "summary_sha256": "f6b790f4d09323cd03cee5f0dff5f7590f1173af8ff8438208a47a6638645286",
+      "source_sha256": "15d92895f67d101a31f8be7c192cf58e61e19b48412b2cf45d1e242425607e18",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38947": {
+      "date": "2026-12-24",
+      "summary_sha256": "3c084d00dba5678e6412c791668b31e067a4803be32c20891afada61712634ac",
+      "source_sha256": "f9573e37e68ed8c6c5c29f4762391c5e02572c9cd1ab8ce409f323463385e295",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38924": {
+      "date": "2026-12-24",
+      "summary_sha256": "bcf3c63c5212f9621fc4745828a1b28340fef28026d31c15e976e66ca0e60e80",
+      "source_sha256": "e2a8d6393a4512d1e56ebc4fdf51e2d4c2082e99b89c07232f79eab4af455678",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38881": {
+      "date": "2026-12-24",
+      "summary_sha256": "9d857778597aacca29eeb486ee5b131fc56231a5d676126d52b22786590b109c",
+      "source_sha256": "7294d1d9b2bcccf6d6c2d5ec64969ded43c010ffec071d6e27696e5d8a6d563a",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38855": {
+      "date": "2026-12-24",
+      "summary_sha256": "6a93bdf80ab713bbc55e91796dc7bb0b872154ab2d27cbd9982de2f59dc1d2aa",
+      "source_sha256": "8a13090b81e9edd73b98eed82dbffc994d044c1ac234ba412e709ecc00cc14b2",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38680": {
+      "date": "2026-12-24",
+      "summary_sha256": "d63406ef9b47809459e9d6a47ddc455be69d345622517af817807def9605fca4",
+      "source_sha256": "316c4484bb85adede1715f5dedfdd3ad0bd0468c6dbc1026791688c32bec3709",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38574": {
+      "date": "2026-12-24",
+      "summary_sha256": "5a89e72b41088c1983868e94063eb1cfa684e2753076a54d8251585066888522",
+      "source_sha256": "a8b9132c0c916542247474c0c7ff57702e585ef7903c091af4fd6341ff92bb97",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38572": {
+      "date": "2026-12-24",
+      "summary_sha256": "110c831b22a51509ab1ff841ad59d1d88d4b27f3fb7cffeef7da36e8f2602c6e",
+      "source_sha256": "d47d64d4aa8f55dae82b64b9b36a77e4be734d5560d061f95b8999ffb017e7d5",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38565": {
+      "date": "2026-12-24",
+      "summary_sha256": "1f248dd2279c6bad568b2c2db91e3f26bc4eb4db84f29d908f928ec624fe1b8e",
+      "source_sha256": "99970ca458a7469d08056ec218c0eba1b47e843fba04c0689d1694a588f888c4",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38296": {
+      "date": "2026-12-24",
+      "summary_sha256": "b4ff21daae6b3d0a203bb8bdb7066a456edd7e743c94b6f818b02f63090f70b8",
+      "source_sha256": "40b785833f5912558d4096a502506e0c6d307a1ffc2c0553ae9459f2c2aeffc8",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38275": {
+      "date": "2026-12-24",
+      "summary_sha256": "c54124c55d0496f6b79cb98458c92146d206ba1e6fbd905846a504b9ecce290a",
+      "source_sha256": "e310747b36a88b9861bb5427d57d39dadf8f6aeb91cdab6d8b229e41f0769463",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38179": {
+      "date": "2026-12-24",
+      "summary_sha256": "1d1c6608b238d50046047f92123e6eec83da8c0fd785e08ee405eedc1f7232d5",
+      "source_sha256": "231e9f280828d9403dbc2c3ea4e150a2ab1db8bd84486b12e1b9a972b60b2cc8",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38159": {
+      "date": "2026-12-24",
+      "summary_sha256": "7a5738457149ddc4bbc679f9c23dcdfd6a11b7a470b30f40d77783181c05b2a1",
+      "source_sha256": "3ccd56f90dbcf746e160b3950f398e9bf6465d70bae11ffb77c58554501ecded",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39672": {
+      "date": "2026-12-24",
+      "summary_sha256": "c455ecc7456ef0649b33a504a7a5b4ec21d3400b5951ce59f4768babac5d13b1",
+      "source_sha256": "4b1b3be167198be2c82bee291b567c23665b652f79f2e40989d67f66558197c3",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39114": {
+      "date": "2026-12-24",
+      "summary_sha256": "34b8e197c24550b693f92baaaf6443acde85a5cb7f78b6652aa5bc393989f5b0",
+      "source_sha256": "ac7e3ba5467016808a65ed98ab2f08e23e9566154b51c94d47bc4d3723aae05a",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39063": {
+      "date": "2026-12-24",
+      "summary_sha256": "4ac7b9b0f5cd28c1cf3eef97295d0e1aff6353ab153c400ed2702b09c2310262",
+      "source_sha256": "3cb1d97c5ba934292d1867b7c77422b82f6de76b21aad82a8a8d9717cec77f7e",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38849": {
+      "date": "2026-12-24",
+      "summary_sha256": "a1dbd74b3659218d8505912e6e25a32b657b450840edfc2ba4c4c28a0a200640",
+      "source_sha256": "04abcaa61492e304148913a80b0539890c96c0b68a5dfc16405919cdff1d2c1e",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38320": {
+      "date": "2026-12-24",
+      "summary_sha256": "679e67ef881c5b40226f2672e83eb6cde7777e07a4edc18b4a107549dae8943a",
+      "source_sha256": "edd0d1302307cd90e6f8e7f26db1c2d192354c7f5e7a55e00caa5be2497d299f",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38197": {
+      "date": "2026-12-24",
+      "summary_sha256": "c0518dd54ba0a0ebe09968b7797066cdc59cfee12feeff3bd7a00e56ee449408",
+      "source_sha256": "aa66925e79b4fec440f00c5337a95953731e403602b791ea2e6b042cffaf9cd5",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.38075": {
+      "date": "2026-12-24",
+      "summary_sha256": "184d259047fbadeac7bb7ccbbf30ce12bd4b718cebf8bab9766b15404c6b6ddc",
+      "source_sha256": "4d93ee3ac877ada48340b2e27362d3fa0775971eee3cd689de0b56d83c2087d1",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.37816": {
+      "date": "2026-12-24",
+      "summary_sha256": "df26d2efe0f11fc59d49ad6d5b8b3b6f65f5024fee7ea2b78bc3c9dbdd01146b",
+      "source_sha256": "acf7fca1b8a43a7c3a3a4adf0f83423df17c4cac4c6058b853303d6174a7df83",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39395": {
+      "date": "2026-12-24",
+      "summary_sha256": "53318362e9afc2dc13ecd7383251c83f93560962cf01a2c6ba63d7c873ac1969",
+      "source_sha256": "7c8de8878b1e08016de81674f51a5a4b45ddb554de0ac2b3ccaf0b474f153491",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.39209": {
+      "date": "2026-12-24",
+      "summary_sha256": "bc2a99be53b53022f3f63f700975533f7f0684c457181d5848e1aeedc1ad3414",
+      "source_sha256": "665bcf4d7dae3d736a56ac2d436b7c71eed73cd40e7c4ae3df26e4416adaacc6",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
+    },
+    "2612.37804": {
+      "date": "2026-12-24",
+      "summary_sha256": "c62e639352b11df45715eb53e4b85448bbd2946a433d695a84d3c204c8f2d4af",
+      "source_sha256": "80df75511747547d02b85d2d4cfef936f013156d1470dafd0b8d1963e504916f",
+      "topics_enabled": true,
+      "languages": {
+        "English": "pending",
+        "Chinese": "pending"
+      }
     }
   }
 }
