@@ -895,4 +895,5 @@
 2026-12-24_AI_enhanced_Chinese.jsonl
 2026-12-24_AI_enhanced_English.jsonl
 2026-12-25.jsonl
+2026-12-25_AI_enhanced_Chinese.jsonl
 2026-12-25_AI_enhanced_English.jsonl
