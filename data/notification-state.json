@@ -174276,6 +174276,3153 @@
           "email": "920123044@qq.com"
         }
       ]
+    },
+    "2612.48241": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48241",
+        "title": "All-optical control of betatron radiation and electron dynamics with a weak Laguerre-Gaussian pulse in laser wakefield acceleration",
+        "authors": [
+          "Qiaokai Chen",
+          "Jia Wang",
+          "Song Li",
+          "Gaojie Zeng",
+          "Hai Jiang",
+          "Kangnan Jiang",
+          "Hao Wang",
+          "Shixia Luan",
+          "Ke Feng",
+          "Wentao Wang"
+        ],
+        "summary": "Controlling transverse wakefields and electron dynamics is essential for tailoring betatron radiation in laser wakefield acceleration.Using quasi-three-dimensional particle-in-cell simulations, we investigate the coherent superposition of a weak Laguerre--Gaussian (LG) pulse and an intense Gaussian driver that accounts for more than 99% of the sum of the individual peak intensities. The resulting transverse intensity asymmetry drives directional plasma-bubble drift, promoting off-axis electron injection and larger betatron oscillations. The drift can enhance the photon yield and total radiated energy by factors of 1.51 and 2.74, respectively, while nearly doubling the critical photon energy relative to the pure-Gaussian case. And rotating the LG field enables directional control of the betatron radiation angular distribution. In the presence of net optical OAM, the transverse intensity pattern rotates during propagation. When directional bubble drift is suppressed for m>1, this rotation is accompanied by azimuthal modulation of the transverse electron momenta and the formation of intertwined electron beamlets. These results suggest an all-optical approach to tailoring electron-beam structure and betatron radiation from compact X-ray sources.",
+        "categories": [
+          "physics.acc-ph",
+          "physics.plasm-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48346": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48346",
+        "title": "Optical Vortex Control of Spin Polarization in Laser Wakefield Acceleration",
+        "authors": [
+          "Jia Wang",
+          "Wentao Wang",
+          "Song Li",
+          "Ke Feng",
+          "Gaojie Zeng",
+          "Kangnan Jiang",
+          "Hai Jiang",
+          "Yanjie Ge",
+          "Shixia Luan",
+          "Ruxin Li"
+        ],
+        "summary": "Spin depolarization during injection poses a major challenge to generating highly polarized, high-charge electron beams in laser wakefield accelerators. We show that a weak Laguerre-Gaussian pulse superimposed on a Gaussian driver can substantially suppress depolarization by controlling the orbital dynamics of sheath electrons. Laser interference breaks the cylindrical symmetry of the wake and induces azimuthal electron motion. The resulting modification of electron trajectories is accompanied by enhanced acceleration and reduced spin precession near the rear of the plasma bubble. Consequently, electrons undergo less spin rotation following spin reversal, preserving a high degree of spin alignment. Quasi-three-dimensional particle-in-cell simulations demonstrate a doubling of beam polarization from approximately 40% to 80%, while maintaining nanocoulomb-level charge, percent-level energy spread, and a brightness exceeding $10^{15}\\,\\mathrm{A}\\,\\mathrm{m}^{-2}$ per 0.1% bandwidth. The same scheme also enables control over the transverse structure and orbital angular momentum of the injected bunch.",
+        "categories": [
+          "physics.plasm-ph",
+          "physics.acc-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48749": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48749",
+        "title": "Momentum-resolved photoelectron interferometry of charge migration and photoionization time delays",
+        "authors": [
+          "Kyle A. Hamer",
+          "Nicolas Douguet"
+        ],
+        "summary": "We theoretically investigate charge migration (CM) dynamics in the molecular hydrogen ion ($\\text{H}_{2}^{+}$) using the time-dependent quantum chemistry code ATTOMESA. After preparing the system in a superposition of the ground and first excited states, we analyze molecular-frame photoelectron momentum distributions (PMDs) generated by delay-dependent few-cycle laser pulses. Using an analytical model, perturbation theory, and full ab initio time-dependent simulations, we demonstrate that the asymmetry of these PMDs oscillates at the exact frequency of the underlying CM. Furthermore, we show that when the laser polarization is perpendicular to the molecular axis, two-center Coulomb scattering and phase-space interference is effectively suppressed, allowing the PMD asymmetry to serve as a direct probe of the time-dependent expectation value of the bound wavepacket's linear momentum. We also successfully reconstruct the differential photoionization time delay between the gerade and ungerade molecular orbitals for a wide range of photoelectron momenta. Finally, we explore how this technique, which we call interferometric photoionization phase tomography (IPPT), can be applied to other diatomic molecules.",
+        "categories": [
+          "physics.atom-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48668": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48668",
+        "title": "Tunable dissipative solitons in a parametric oscillator based on atomic four-wave mixing",
+        "authors": [
+          "Sutapa Ghosh",
+          "Brielle E. Anderson",
+          "Gregory Moille",
+          "Zhifan Zhou",
+          "Kevin Jones",
+          "Paul D. Lett"
+        ],
+        "summary": "Temporal dissipative solitons are central to nonlinear photonics, yet conventional platforms such as optical fibers and microresonators provide limited dispersion tunability and weak nonlinearities. Here, we demonstrate a highly tunable soliton platform based on atom-light interactions in a rubidium-vapor optical parametric oscillator. A continuous-wave pump drives four-wave mixing in the vapor, generating probe and conjugate fields, one of which is fed back through a fiber loop to form the oscillator. By tuning the pump intensity and detuning, we control the dispersive properties and third-order nonlinearity of the medium, enabling the formation of diverse nonlinear states including bright and dark solitons, soliton crystals, dark-bright soliton pairs, platicons, and breather solitons. Unlike conventional systems, solitons emerge spontaneously without cavity scanning or pulsed excitation. The system isolates gain, dispersion, and nonlinearity within the atomic medium, allowing flexible cavity-length tuning without modifying other operating parameters. We introduce the technique of characterizing the solitonic states through the linewidth of the output intensity power spectrum, which remains independent of cavity length and is limited only by the experimental apparatus, indicating a high degree of phase coherence. This contrasts with conventional mode-locked states, where the linewidth scales inversely with the square of the cavity length. With pulse durations of ~100 ns determined by the gain bandwidth of the four-wave mixing, the solitons can be directly detected for rapid and complete characterization. This platform offers a versatile route for exploring nonlinear optical dynamics and developing applications in quantum photonics and communication.",
+        "categories": [
+          "physics.atom-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48666": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48666",
+        "title": "A new approach to calculating the cross section of the rainbow scattering of atoms and ions",
+        "authors": [
+          "V. P. Koshcheev",
+          "Yu. N. Shtanov"
+        ],
+        "summary": "The differential cross section of rainbow scattering is constructed with the potential of interaction between atoms, which is calculated in the first order of Born perturbation theory, taking into account averaging over collective vibrations of atomic electrons and nuclei. This potential energy coincides with the first correction to the total energy of a diatomic molecule, which was previously calculated in the first order of stationary perturbation theory. The differential cross-section of the rainbow scattering of a carbon atom on a carbon atom is zero at zero departure angle and decreases exponentially after reaching the maximum value. The differential cross section of the rainbow scattering of a carbon ion on a carbon atom is not zero at zero departure angle.",
+        "categories": [
+          "physics.atom-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48184": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48184",
+        "title": "Positive Field Shift Linking Solid-State and Trapped-Ion 229Th Nuclear Clocks",
+        "authors": [
+          "Han Wang",
+          "Zheng Pan",
+          "Rundong Zhao"
+        ],
+        "summary": "Guiding trapped-ion 229Th searches from solid-state clock measurements requires knowing whether the host crystal shifts the nuclear resonance up or down. Using relativistic all-electron many-body calculations including QED effects, we show that CaF2 induces a positive shift of +148(20) MHz at its C3v site relative to free Th4+. Pauli orthogonalization of fluoride tails outweighs Th4+ core screening, placing trapped Th4+ at 2 020 407 241(20) MHz and Th3+ at 2 020 406 670(100) MHz, over 400 MHz below current experimental search targets.",
+        "categories": [
+          "physics.atom-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47744": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47744",
+        "title": "Kepler-assisted inverse trajectory enumeration: An exact-Jacobian boundary-value solver for semiclassical strong-field ionization",
+        "authors": [
+          "Tao Chen",
+          "Yang Li",
+          "Feng He"
+        ],
+        "summary": "Evaluating semiclassical photoelectron momentum distributions (PMDs) in strong-field ionization requires finding all classical trajectories reaching each target final momentum. We present Kepler-assisted inverse trajectory enumeration (KITE), a multi-branch boundary-value solver combining analytical Coulomb-tail asymptotics with exact-Jacobian root finding. Differentiating the hyperbolic Kepler map analytically gives the asymptotic momentum, regularized Coulomb phase, and sensitivity matrices in $\\mathcal{O}(1)$ operations, removing $\\mathcal{O}(t^{-1})$ cutoff errors and speeding up post-pulse evaluation by over two orders of magnitude. KITE also separates the fixed-exit Van Vleck-Gutzwiller stability matrix from the total Newton Jacobian, using a nonautonomous flow identity to include implicit release-time and tunnel-exit variations algebraically without finite-difference evaluations and restore quadratic convergence. Density-based clustering, trust-region dogleg steps, and deduplication identify interfering orbits without \\textit{a priori} classification, while symmetry deflation recovers out-of-plane trajectories in reflection-symmetric three-dimensional fields. In a two-cycle hydrogen test ($1.739\\times10^7$ refinements), $97.12\\%$ converge, with Newton-converged runs taking a median of two iterations. Benchmarks against three-dimensional time-dependent Schrödinger equation simulations for H, He, and Ar reproduce rescattering plateaus, phase-sensitive diffraction minima, and non-axisymmetric PMDs, achieving $1.68$-fold and $10.1$-fold planar-orbit wall-clock speedups in circularly polarized H and counterrotating bicircular He.",
+        "categories": [
+          "physics.atom-ph",
+          "physics.comp-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47435": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47435",
+        "title": "Compact complex Gaussian representations of strong-field ionization in circular and bicircular laser fields",
+        "authors": [
+          "Agnieszka Jaron"
+        ],
+        "summary": "We investigate complex Gaussian representations of ionization resonances of hydrogen and the fixed-nuclei molecular ion H$_2^+$ in circular and counter-rotating bicircular laser fields in the near- and mid-infrared regime. The rotating-frame transformation eliminates the time dependence for circular polarization and axial alignment, and reduces the $ω$-$2ω$ counter-rotating problem to harmonics of $3ω$. Mixed real and complex Gaussian bases represent both the initially bound electronic state and the resonance associated with escape. For hydrogen, a fixed spatial basis of 266 functions with $\\ell \\le 6$ reproduces finite-basis complex-rotated Laguerre reference rates to within one percent at the investigated wavelengths of 800-3200 nm. For the counter-rotating field, the same spatial basis gives sub-percent agreement with reference calculations from 1600 to 3200 nm when additional residual Floquet blocks are included. For H$_2^+$ at an internuclear separation of 2 a.u., a two-centre parity-adapted basis of 418 functions gives sub-percent agreement with independently discretized prolate-spheroidal reference rates at the investigated field strengths. The rate enhancement relative to static-field ionization decreases towards longer wavelengths; numerical results are consistent with a leading quadratic frequency correction near the static limit. These results establish a compact route to total resonance widths, without requiring the same representation to reproduce asymptotic photoelectron distributions, and motivate extensions to molecular electronic-structure methods.",
+        "categories": [
+          "physics.atom-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.49024": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.49024",
+        "title": "Considering the Contracted Schrödinger Equation for modeling the Probability Density Function. Application to the H and He atoms based on a mathematical methodology which involves the Laguerre functions",
+        "authors": [
+          "J. E. Pérez",
+          "D. G. Zaccari",
+          "A. T. Soltermann"
+        ],
+        "summary": "The Contracted Schrödinger Equation depends on the exact wave function (WF), probability density and the exact energy. For an atomic system composed of N electrons, with the Coulomb interaction between them and the fixed nucleus, we propose a model in which an approximate reference WF is introduced into the terms that depend on the exact WF. Obtaining a new inhomogeneous second order partial differential equation for a new approximate probability density function and a corresponding new approximate energy. We design an algorithm to solve this differential equation by expanding a particular solution using the Laguerre functions. The expansion coefficients are determined by solving an inhomogeneous matrix system, the approximate energy is obtained by means of the normalization condition, a first principle condition. This solution is shown for the Hydrogen Atom, using the knowledge of its exact solution, given a general mathematical procedure. The method applied to the He atom using a simple approximate reference WF and the approximate solution function satisfies the cusp condition i.e. it is a general property of the solutions, giving an improvement with respect to the approximate reference one. The solution is non-negative with exponential decay at infinite. The obtained value of the approximate energy is interpreted through a relationship between the energy differences and densities differences, which is another property of the proposed model. For the simple He reference WF, we derive an alternative approximate differential equation by modeling a specific component of the kinetic energy, thereby transforming a known term in the original approximate differential equation, showing the corresponding results. Because it is a rigorously founded, the model developed here for simple atomic systems can be extended to other quantum systems.",
+        "categories": [
+          "physics.chem-ph",
+          "physics.atom-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48929": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48929",
+        "title": "Jump-induced quantum exceptional points in the dissipative Jaynes-Cummings model",
+        "authors": [
+          "Aritra Ghosh",
+          "Adam Miranowicz"
+        ],
+        "summary": "We study exceptional points (EPs) in the dissipative Jaynes-Cummings model, considering both the effective non-Hermitian Hamiltonian governing the conditional no-jump evolution and the Liouvillian governing the unconditional evolution. In particular, we present a distinct class of cross-sector Liouvillian EPs generated solely due to quantum jumps. Using the Gorini-Kossakowski-Sudarshan-Lindblad description for Markovian dissipation, we show that these points arise when quantum jumps couple degenerate decay modes in adjacent excitation-number sectors. At resonance, we observe a fundamental difference between the two types of Liouvillian EPs: (i) the ones inherited from EPs of the no-jump Hamiltonian mark the transition from overdamped to oscillatory excitation exchange within a given excitation sector; by contrast, (ii) the purely jump-induced cross-sector EPs that we identify occur within the overdamped regime and are not associated with the emergence of oscillations. These cross-sector Liouvillian EPs have no counterpart in the no-jump Hamiltonian dynamics within the participating excitation sectors and require no postselection, therefore giving direct signatures of quantum jumps.",
+        "categories": [
+          "quant-ph",
+          "cond-mat.mes-hall",
+          "cond-mat.stat-mech",
+          "physics.atom-ph",
+          "physics.optics"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47589": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47589",
+        "title": "Atomic-to-collective evolution of subgap excitations in three-dimensional Coulomb-paired fermion condensates",
+        "authors": [
+          "G. F. Mkrtchian"
+        ],
+        "summary": "As their density increases, charge-neutral two-component Coulomb systems (electron-hole matter, electron-positron matter) evolve from a dilute gas of hydrogenic pairs to a dense fluid of overlapping pairs. We study the collective excitations of this paired state at zero temperature in 3D using bare Coulomb Hartree-Fock-Bogoliubov theory and its conserving linearization. For equal masses the model is universal in the effective Bohr radius $a_X$ and binding energy $E_X$, so the results apply to excitonic systems with a static dielectric constant and for the spin-singlet paired branch to positronium. We follow three main subgap branches. In addition to the neutral Goldstone mode, the $1s\\to2p$ transition develops into a charge-active branch whose spectral fractions approach the hydrogenic values at low density. The $2s$ transition develops into a Higgs-like amplitude mode which at $na_X^3=0.36$ is $0.38E_X$ below the pair-breaking threshold, carries most of the inverse moment amplitude spectral weight at zero momentum and modulates the gap at nearly constant shape. At zero momentum, the s-wave response reduces exactly to a radial problem that shows a Rydberg-like series of bound pair-breaking states at the threshold and no further resonance in the second-sheet region we searched. The dilute composite-boson description acquires substantial errors near $na_X^3\\sim10^{-2}$, and within mean-field theory the uniform paired state is not self-bound.",
+        "categories": [
+          "cond-mat.quant-gas",
+          "cond-mat.supr-con",
+          "physics.atom-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48614": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48614",
+        "title": "How to cut a dendrogram: a GNN-based receipt",
+        "authors": [
+          "Salvatore Calderaro",
+          "Giosuè Lo Bosco",
+          "Salvatoe Miccichè"
+        ],
+        "summary": "The main aim of the present work is to use Graph Neural Networks (GNNs) methodologies as a guide for the identification of the clusters within a hierarchical tree or dendrogram obtained from N timeseries in standard multivariate analysis.\n  GNNs are a class of neural networks designed to operate on graph-structured data and can be used to learn node-specific embeddings starting from an initial distance measure used to construct a K-NN graph G, which serves as a structural prior. Such prior is constructed by aggregating the information about the first k neighbours of each node.\n  Our idea is to consider such k-NN graph G and partition it in communities by using a certain community detection algorithm. Our claim is that these communities drive the cluster structure in the corresponding hierarchical tree. We will illustrate the effectiveness of our claim by considering two datasets: an empirical dataset of hundred financial times series and a surrogate dataset of 100 timeseries with given correlation structure. We will also investigate what is the role of the timeseries finiteness in the detection of the dendrogram clusters.",
+        "categories": [
+          "physics.comp-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47930": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47930",
+        "title": "Flow Distorted Plane Waves",
+        "authors": [
+          "Zekun Shi",
+          "Jiaxi Zhao",
+          "Tianbo Li",
+          "Stephen Gregory Dale",
+          "Min Lin",
+          "Giovanni Vignale",
+          "Kenji Kawaguchi"
+        ],
+        "summary": "Plane waves resolve the sharp variation of all-electron orbitals near a nucleus only at the cost of the same fine resolution throughout the crystal. We introduce flow distorted plane waves, in which a coordinate map composed of symmetry-preserving layers concentrates the resolution near the nuclei and is optimized for the total energy under a compression limit that makes the optimization robust. For diamond, cubic BN, 3C-SiC, MgO and silicon with point nuclei, energies and bands converge to full-potential results on much coarser grids than with uniform plane waves, and on the same grid the energy errors are smaller than with the maps of previous distorted-plane-wave methods, mainly because layers can be composed. Flow distorted plane waves thus bring all-electron accuracy within reach of a plane-wave basis of moderate size, with a compact coordinate map in place of pseudopotentials or atom-centered functions.",
+        "categories": [
+          "physics.comp-ph",
+          "cond-mat.mtrl-sci",
+          "physics.chem-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47562": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47562",
+        "title": "Geometric weighting of variational reconstruction for wall shear on stretched quadrilateral meshes",
+        "authors": [
+          "Chong-Bo Zhou"
+        ],
+        "summary": "Geometric weights set the relative influence of long and short faces on the velocity gradient reconstructed in a stretched cell. We derive a reference weight from the minimum gradient energy required to sustain a unit difference between two cell averages. On adjacent rectangles the resulting multiplier of the face integral is proportional to the inverse centroid distance. On general quadrilaterals an equilibrated flux provides an estimate of the energy. We construct a family of positive corrections that preserve the kernel of the reconstruction and select the geometric functions by their effect on wall shear. The selection accounts for both the reconstruction error at exact averages and the change in this error when the averages are computed. On a prescribed table of wedge-flow sensitivities, at least nine of seventeen candidate functions are needed to retain 90% of the best common first-order decrease. The best nine retain 92.34%. We then fit their coefficients at finite amplitude. At fixed derivative weights, replacing the square-root weight by the resulting rule reduces the relative shear error by 7.60% in a converging wedge and 31.30% on the inner wall of a polygonal annulus. Skin-friction discrepancies decrease by 5.96% and 5.85% against two turbulent flat-plate references and by 1.45% in reconstruction from a prescribed airfoil velocity field.",
+        "categories": [
+          "physics.comp-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48838": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48838",
+        "title": "ICTC-VoltH: a unified Hamiltonian network for constant-potential molecular dynamics and electronic structure",
+        "authors": [
+          "Ruixiang Lin",
+          "Bojun Xiao",
+          "Guang-Jie Xia"
+        ],
+        "summary": "An electrode charges by filling its bands, so its charge hardly changes while the chemical potential crosses a gap. Constant-potential machine-learning models lack such a gap or calculate electronic states at every step. In ICTC-VoltH, band-filling equilibration (BFE) fills two learned bands on every atom. For TiO$_2$ under water it predicted a charging plateau that density-functional theory (DFT) then confirmed and that persisted in dynamics at 300 K. Seven frameworks trained on the same films missed it. The same equations reproduced the linear charging of gapless Bi$_2$Te$_3$. At up to three times the training charge, BFE predicted the chemical potential of WSe$_2$ with a mean absolute error of 11 meV, against 209 meV for a quadratic model. Trained without applied fields, BFE predicted the electronic dielectric constant of water to 1.4% on average. A single BFE charge distribution governs how energy, forces and Hamiltonian respond to charging, so the Hamiltonian network of intrinsic irreducible Cartesian tensor carriers (ICTC) learns from neutral structures only. Diagonalized offline, its Hamiltonians trace charging hysteresis to a shift of the whole gap that DFT confirmed.",
+        "categories": [
+          "cond-mat.mtrl-sci",
+          "physics.chem-ph",
+          "physics.comp-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48781": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48781",
+        "title": "What machine learning learns about topological phases: gauge structure and principles of explainability",
+        "authors": [
+          "Nicolaus Linneu Holanda",
+          "Ivan Eugenio Cunha"
+        ],
+        "summary": "Explanations of machine-learned classifiers are increasingly used to say what a model has learned about a physical system, but there is rarely a ground truth to check them against. We study a case where there is one. Decision trees trained on single real-space eigenvectors of Su-Schrieffer-Heeger (SSH) chains classify the winding number, and their feature importances concentrate on a few lattice sites [Phys. Rev. B 102, 054107 (2020)]. Here the input manifold is known in closed form: a bundle whose base is the physics (hopping ratio and wavenumber) and whose fibre is a gauge, the basis inside each degenerate +/-k subspace. The label is constant on fibres, and exact rules classify both single eigenvectors and the gauge-invariant ground-state projector. Against this ground truth we show that the site signatures are gauge-covariant, not physical: they move with the rule that fixes the basis and vanish when the gauge is randomized, while accuracy survives. Axis-aligned learners read whichever coordinates a gauge section aligns with, and most of their errors near the phase boundary are limits of the learner, not of the input; the three ways of fixing a gauge (by rule, by changing the physics, by removing it) give explanations with different meanings; and attributions on and off the data manifold give opposite position profiles. Permutation importance, TreeSHAP, on-manifold Shapley values and neural-network gradients behave alike, but a single trained model can be sparse in any gauge, so covariance must be tested over training draws. A Chern insulator shows that one eigenvector cannot determine the label, and Laplacian positional encodings on graphs reproduce the covariance and its remedies outside physics. Predictions were registered before each experiment. We condense the results into principles and a checklist for explainability in physics.",
+        "categories": [
+          "quant-ph",
+          "cond-mat.mes-hall",
+          "cs.LG",
+          "physics.comp-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48780": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48780",
+        "title": "QWSim: An Open-Source Framework for Quantum Transport and Operating-Domain Inverse Design of Quantum Cascade Lasers",
+        "authors": [
+          "Shengguo Yang",
+          "Xiaoxuan He",
+          "Jinzhe Zeng",
+          "Qiangqiang Gu"
+        ],
+        "summary": "Inverse design of quantum cascade lasers (QCLs) often seeks to maximize optical gain at a prescribed electric field. Yet changes in epitaxial layer thickness can shift the resonant conditions for carrier injection, altering the range of biases, temperatures, and frequencies over which a device provides useful gain. Here we introduce QWSim, an open-source computational framework coupling band-structure calculations, periodic nonequilibrium Green's function (NEGF) quantum transport, optical waveguide analysis, and continuous-wave electrothermal modeling with operating-domain Bayesian optimization (PI-ODBO) that adaptively samples both epitaxial structures and electric fields. In a 22-layer mid-infrared laser, two designs with nearly identical radiative figures of merit exhibit opposite changes in population inversion with increasing bias, reversing their gain ranking. Optimizing the integrated above-threshold gain across the operating range via active structure-field sampling increases its mean value by 21.5% relative to fixed-bias optimization across eight paired trials, despite a 23.4% reduction in gain at the nominal bias and only a 2.9% increase in peak gain. Further calculations reveal competing requirements for thermal tolerance and operating-range coverage in strain-balanced mid-infrared lasers, and for high-temperature gain and spectral compliance in terahertz lasers. These results identify bias-dependent redistribution of gain as a design degree of freedom overlooked by single-point optimization.",
+        "categories": [
+          "cond-mat.mtrl-sci",
+          "physics.app-ph",
+          "physics.comp-ph",
+          "physics.optics"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48450": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48450",
+        "title": "Quantum virial coefficients of atoms and molecules from a diagrammatic expansion",
+        "authors": [
+          "Giovanni Garberoglio",
+          "Robert Hellmann"
+        ],
+        "summary": "We extend the hypertree expansion of Hellmann and Bich for the $n$th virial coefficient $B_n$ to quantum systems, using the path-integral formulation with Boltzmann statistics. Our quantum generalization reduces to a sum over the proper colorings of the clusters (hyperedges) that make up the Hellmann-Bich diagrams, where each color represents an independent ring polymer realization. We evaluate this sum efficiently with a tree recursion that introduces no catastrophic cancellation. The method applies at any order to atoms and to rigid and flexible molecules; it neglects only exchange effects, which matter for helium and hydrogen below about 8 K and 10 K, respectively.\n  Using state-of-the-art two-, three-, and four-body potentials, we compute path-integral and semiclassical values of $B_4$-$B_7$ for ${}^4$He and of $B_5$ and $B_6$ for natural neon. Additionally, we report semiclassical values of $B_8$ for ${}^4$He. The four-body contribution is not included in the values of $B_6$-$B_8$ for ${}^4$He. The semiclassical approximation is adequate for neon, but fails for helium below about 120 K for $B_4$, 270 K for $B_5$, and 500 K for $B_6$, and shows deviations of about 1\\% up to at least 1000 K for $B_7$. Our results agree with literature values of $B_4$, $B_5$, and $B_7$ for helium, but show a significant discrepancy for $B_6$.",
+        "categories": [
+          "physics.chem-ph",
+          "physics.atm-clus",
+          "physics.comp-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48420": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48420",
+        "title": "Dissipativity Criterion for Moment Closure Systems of Kinetic Equations",
+        "authors": [
+          "Wen-An Yong"
+        ],
+        "summary": "For a kinetic equation satisfying an H-theorem, a fundamental question is how to assess whether its approximate models inherit the dissipation feature characterized by the H-theorem. The classical BGK model and two classes of discrete-velocity models all possess the dissipation property with explicit convex entropies. However, the entropy framework does not directly apply to non-conservative moment closure systems. We advocate using the structural stability condition proposed in 1992 by the author for hyperbolic relaxation systems as a criterion to assess the moment closures. The criterion is illustrated through its application to quadrature-based moment methods. We show that the condition is invariant under diffeomorphic changes of unknown variables. Moreover, we point out that certain other entropy conditions in the literature seem unable to serve as such a criterion.",
+        "categories": [
+          "math-ph",
+          "math.AP",
+          "physics.comp-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48299": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48299",
+        "title": "PICSP3D: a parallel three-dimensional electrostatic particle-in-cell code for plasma-object interaction",
+        "authors": [
+          "Sayan Adhikari",
+          "Rakesh Moulick",
+          "Rinku Mishra"
+        ],
+        "summary": "We present PICSP3D, an open-source, non-relativistic electrostatic particle-in-cell code in three spatial dimensions with three velocity components (3D3V) for low-pressure plasmas interacting with conducting objects of arbitrary shape, such as spacecraft, probes, dust grains and electrodes. Its distinctive feature is that objects taken directly from computer-aided design (CAD) are embedded in a uniform Cartesian grid: their surfaces enter the Poisson equation through second-order Shortley-Weller cut-cell stencils instead of a first-order staircase, so that no body-fitted mesh has to be generated and the particle work stays simple and cheap to parallelise. Objects are built from analytic primitives by constructive solid geometry or imported as triangle meshes (STL) exported from CAD software; generalised winding numbers make the inside-outside test robust to overlapping shells and small gaps. Floating conductors charge self-consistently through a capacitance-matrix method that keeps a single Poisson solve per step, and the Poisson equation is solved with a conjugate gradient (CG) method preconditioned by geometric multigrid. The code also provides the Boris pusher in uniform and spatially varying magnetic fields, secondary emission, photoemission with self-shadowing, Monte Carlo collisions with a neutral background and binary Coulomb collisions, and it is parallelised with MPI across grid subdomains and OpenMP threads within each subdomain. We describe the algorithms and the software, verify the code against analytic results and theory in a test suite and sixteen documented examples, from the Poisson solver to Langmuir probe characteristics, ion mobility and Coulomb relaxation, and report strong- and weak-scaling measurements on a 72-core shared-memory node.",
+        "categories": [
+          "physics.plasm-ph",
+          "physics.comp-ph",
+          "physics.space-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47824": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47824",
+        "title": "Quantifying numerical uncertainty in lattice thermal conductivity predictions",
+        "authors": [
+          "Xinglei Zhao",
+          "Zeyu Liu"
+        ],
+        "summary": "Reliable first-principles predictions of lattice thermal conductivity require quantifying numerical uncertainty, yet a single reported value hides sensitivity to computational settings. Harmonic, anharmonic, and transport parameters can jointly affect predictions, but the cost of first-principles calculations makes multiparameter scans impractical. Convergence tests therefore vary one parameter at a time, leaving joint and separate contributions unquantified. We introduce a multivariate numerical uncertainty quantification framework coupling density functional perturbation theory, a fine-tuned machine-learning interatomic potential, and a single phonon Boltzmann transport equation solver. Using stratified sampling and Gaussian-process surrogates over a constrained feasible domain, we propagate joint parameter variations into full 300 K thermal conductivity distributions for silicon (Si), wurtzite gallium nitride (GaN), and metallic θ-phase tantalum nitride (θ-TaN). Numerical settings alone yield coefficients of variation of 7.1%, 14.8%, and 20.2%, respectively, with a pronounced high-conductivity tail in GaN. Conditional variance indicators separate main and pairwise effects, identifying the third-order cutoff as a common major source alongside material-specific transport mesh, broadening, and linear-response sensitivities. Mapping joint samples to common transport settings lowers the standard deviation by about 24% for Si and 22% for θ-TaN while leaving GaN nearly unchanged, isolating force-constant uncertainty from transport integration. Together with quantified surrogate and cross-stage correction errors, the framework turns convergence testing into an uncertainty budget that guides pure-DFT calculations.",
+        "categories": [
+          "cond-mat.mtrl-sci",
+          "physics.comp-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47821": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47821",
+        "title": "Synthesis of Nonlocal Metasurfaces Using Cascaded Local Metasurfaces",
+        "authors": [
+          "Z. Liu",
+          "S. H. Lui",
+          "M. Phaneuf",
+          "F. G. Roque",
+          "P. Mojabi"
+        ],
+        "summary": "This paper considers a hypothetical nonlocal metasurface with arbitrarily prescribed electromagnetic properties. It then determines a cascaded system of local metasurfaces that emulates the same nonlocal properties. The resulting cascade is equivalent to the hypothetical nonlocal metasurface in the sense that they both have identical scattering responses under any incident fields. Mathematically, this therefore constitutes an operator equivalence rather than an equivalence under a specific field transformation. Before addressing the nonlocal operator synthesis problem, two other results are established to lay the groundwork. Firstly, it is proved that the range of attainable nonlocal operators using a cascade of two local metasurfaces is limited. Secondly, it is shown that three-metasurface cascades can realize nonlocal operators that are not achievable by two-metasurface cascades. Building on these two results, the nonlocal operator synthesis approach is formulated as an optimization problem wherein the number of local metasurfaces in the cascade is progressively increased to realize the prescribed nonlocal operator. Finally, the synthesized cascades are tested under multiple incidence angles and validated using two independent solvers. The scope of this paper is limited to reciprocal, lossless, and passive metasurfaces under two-dimensional transverse electric propagation.",
+        "categories": [
+          "physics.app-ph",
+          "physics.comp-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47563": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47563",
+        "title": "Idempotent Lattice-Gas Factorization of the Ising Partition Function: Rigorous Two-Sided Bounds, Contour Top-$K$ Transfer, and Cluster Renormalization in External Fields",
+        "authors": [
+          "Vitalii Semin"
+        ],
+        "summary": "Evaluating the free energy and thermodynamic observables of three-dimensional (3D) anisotropic Ising models in non-zero external magnetic fields ($h \\neq 0$) and low-temperature regimes remains challenging due to the breakdown of $Z_2$ fermionization and the combinatorial complexity of low-temperature expansions (LTE). We present a unified algebraic and computational framework based on an exact idempotent lattice-gas factorization ($s_i \\in \\{0,1\\}$, $s_i^2 = s_i$) on arbitrary weighted graphs $G = (V, E)$. This representation isolates the external field within a one-dimensional Bernoulli filter, connects the partition function to weighted independence, clique, and Lee-Yang polynomials, and enables majorization of inhomogeneous models by homogeneous bounds. From this factorization, we derive closed-form, rigorous two-sided analytical bounds: a plaquette-based Holder ($L^r$) upper bound and a block-partitioned Fortuin-Kasteleyn-Ginibre (FKG) lower bound, extending via convexity to strict two-sided corridors for magnetization and pair correlations. To achieve high precision on single-core hardware in intermediate regimes, we formulate a multidimensional contour integral with rational Cauchy kernels and introduce a wave-front transfer algorithm with top-$K$ monomial truncation equipped with an a posteriori tail bound, alongside single-pass dual-number (2-jet) propagation yielding exact field derivatives ($m$ and $χ$) in one sweep. Coupling this solver with an inverse 3D cluster renormalization group (RG) step reaches macroscopic scales ($N \\sim 10^7$ spins) within seconds. Benchmarks on 3D lattices up to $6 \\times 6 \\times 6$ verify machine-precision agreement with exact transfer matrices, six-digit agreement with Sykes-Essam-Gaunt LTE series, and $<0.0001\\%$--$0.053\\%$ accuracy across the $(J, h)$ plane.",
+        "categories": [
+          "cond-mat.stat-mech",
+          "math-ph",
+          "physics.comp-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47534": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47534",
+        "title": "G4PLASMA: A Modular Extension of Geant4 for Charged-Particle Transport in Plasmas",
+        "authors": [
+          "Giuseppe Antonio Pablo Cirrone Alì Hassan",
+          "Luciano Pandola",
+          "Alberto Sciuto",
+          "S. Ali",
+          "J. P. Hansen"
+        ],
+        "summary": "Geant4 is a widely used Monte Carlo toolkit for simulating particle transport and interactions in matter, but its standard stopping power models do not explicitly account for plasma state-dependent effects such as temperature, ionisation state and collective response. This work presents a roadmap for extending Geant4 to plasma-aware charged-particle transport while preserving its modular process--model architecture. As an implementation step, the modified Li--Petrasso (MLP) stopping power model is integrated as a continuous energy loss model within the Geant4 electromagnetic (EM) framework. The implementation separates the Geant4 electromagnetic-model interface from the numerical kernel responsible for evaluating the MLP stopping power under prescribed plasma conditions.\n  Pointwise numerical verification is performed against an independent MATLAB implementation for alpha particles in deuterium--tritium (D--T) and proton-boron-11 ($p$--$^{11}$B) plasmas, and for protons in D--T plasma. An additional transport-level benchmark compares the energy loss of protons traversing a 1~mm fully ionised hydrogen plasma layer with an independent MATLAB calculation based on the continuous slowing down approximation. Both comparisons show close numerical agreement under the investigated conditions.\n  The present work establishes a basis for incorporating additional plasma stopping-power models and for the future development of more general material- and region-based plasma-state descriptions.",
+        "categories": [
+          "physics.plasm-ph",
+          "physics.app-ph",
+          "physics.comp-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47489": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47489",
+        "title": "Transformer Accelerated Smoothed Particle Hydrodynamics for Friction Extrusion",
+        "authors": [
+          "Shadab A. Shaikh",
+          "Lei Li",
+          "Xi Tan",
+          "Ayoub Soulami"
+        ],
+        "summary": "Smoothed particle hydrodynamics (SPH) is a meshfree Lagrangian method well-suited for simulating friction extrusion (FE), a solid-state process involving large plastic deformation, complex material flow, and strong thermomechanical physics. However, high-fidelity SPH simulations require large particle counts and many hours of computation, limiting systematic exploration of processing parameters for optimization. In this work, SPH simulations of FE of 14YWT oxide-dispersion-strengthened steel were performed for twelve combinations of feed rate and tool rotational speed. Lagrangian particle data were interpolated onto a fixed Eulerian grid. A latent-space surrogate combining a convolutional autoencoder (CAE) and a transformer decoder was developed. The CAE compressed each state into a compact latent representation, while the transformer, conditioned on feed rate and tool rotational speed, advanced the representation in time. Initialized with twenty solver-generated states, the model predicted subsequent states autoregressively. For two process conditions entirely withheld from training, the relative L1 errors (mean $\\pm$ standard deviation across predicted snapshots) were 6.5 $\\pm$ 5.7 and 7.1 $\\pm$ 2.8 % for temperature, 5.7 $\\pm$ 2.2 and 6.8 $\\pm$ 2.7 % for von Mises stress, and 34.5 $\\pm$ 16.3 and 36.9 $\\pm$ 10.0 % for effective plastic strain. Running on a workstation with an Intel Core Ultra 7 165H processor (16 physical cores, no accelerator), the surrogate achieved time savings of 95.6 and 94.2 % and speed-ups of 22.9 and 17.2 times, respectively, relative to the SPH solver running on a single NVIDIA H100 GPU and CPU.",
+        "categories": [
+          "cs.LG",
+          "physics.comp-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47405": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47405",
+        "title": "Electron hydrodynamics in materials from first principles",
+        "authors": [
+          "Tommaso Chiarotti",
+          "Ina M. Sørensen",
+          "Nitay Ben Shachar",
+          "John E. Sader",
+          "Marco Bernardi"
+        ],
+        "summary": "First-principles calculations have transformed the study of electronic transport in materials, yet they have focused largely on the Ohmic regime, where collisions relax the electron momentum. When momentum-conserving electron-electron ($e$$-$$e$) collisions dominate, electrons flow collectively as a viscous fluid, a regime described mainly through phenomenological models. Here we develop a first-principles theory of electron hydrodynamics that enables quantitative predictions of the viscosity tensor of crystals and its temperature dependence, while resolving the underlying scattering processes across bands and momentum space. To achieve this, we use Chapman-Enskog theory to derive a viscous Boltzmann transport equation, and identify a gauge-invariant hydrodynamic momentum, conserved in $e$$-$$e$ collisions, that removes ambiguities introduced by crystal momentum in periodic systems. For graphene, the viscosity predicted in the relaxation-time approximation agrees well with experiments. In phosphorene, we discover a viscosity anisotropy of nearly two orders of magnitude, arising primarily from the anisotropic electron mass, with a Reynolds number in the easy-flow direction greatly exceeding that of graphene. By linking viscous electron flow to electronic structure, our approach enables microscopic interpretation of hydrodynamic experiments, provides parameters for device simulations, and opens a route to discover materials for directional and turbulent electron flow.",
+        "categories": [
+          "cond-mat.mtrl-sci",
+          "cond-mat.mes-hall",
+          "physics.comp-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47270": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47270",
+        "title": "Physics-informed learning of molecular mechanics force fields from first principles",
+        "authors": [
+          "Berkay Günes",
+          "Leif Seute",
+          "Jigyasa Nigam",
+          "Frauke Gräter"
+        ],
+        "summary": "Classical force fields (FFs) are the workhorse for large-scale simulations. They are defined by parameters such as partial charges, Lennard-Jones (LJ) radii and well depths, and atom-type dependent constants describing bonded interactions. Machine learning (ML) has further improved the accuracy of FFs by predicting bonded parameters from molecular environments, but these are typically combined with empirical nonbonded parameters, which limits the accuracy and transferability of MLFFs. Learning both bonded and nonbonded parameters simultaneously from quantum-mechanical (QM) reference data is challenging because different parameter combinations can reproduce similar energy surfaces but encode different physical interactions, thus compromising transferability. In this work, we introduce graFFa which learns bonded and nonbonded interactions simultaneously from ab initio reference data, and show how physically motivated regularization can resolve the parameter non-uniqueness. We show that our model can be efficiently adapted to solvation environments through physics-informed corrections on parsimonious reference data. The resulting model recovers accurate electric response observables and statistical properties, including hydration free energies of the FreeSolv benchmark, reproduces experimental backbone NMR couplings of small peptides, and transfers to large biomolecules such as proteins.",
+        "categories": [
+          "physics.chem-ph",
+          "cs.LG",
+          "physics.comp-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48785": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48785",
+        "title": "A unified theory of modal analysis in fluid flows",
+        "authors": [
+          "Benedikt Barthel Sorensen"
+        ],
+        "summary": "We introduce a unified theory of equations-driven modal analysis for dynamical systems. From the Freidlin-Wentzell theorem we derive a system of first order Hamilton's canonical equations, which for nonlinear dynamics give rise to the instanton equations and for linearized dynamics admits modal solutions which we term canonical modes. These modes may be defined as being orthonormal in space-time over a fixed time window or continuously orthonormal in space for all time. In the former case we show that canonical modes correspond to the time domain formulation of resolvent modes. In the latter case we show that when the adjoint momentum is constrained to live in the subspace of the response, canonical modes reduce to optimally time dependent (OTD) modes. Since our system of Hamilton's equations is first order in time, they may be integrated in time and do not require forming any large space-time operators. This allows us to compute resolvent modes for arbitrarily time varying 2D and 3D flows. We also discuss the connection between harmonically forced OTD modes and resolvent modes.",
+        "categories": [
+          "physics.flu-dyn",
+          "math.DS"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48784": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48784",
+        "title": "Impact dynamics of particle suspension droplets on nonwetting surfaces: a mesoscopic study",
+        "authors": [
+          "Geng Wang",
+          "Junyu Yang",
+          "Timan Lei",
+          "Jin Chen",
+          "Kai Li",
+          "Kai H. Luo"
+        ],
+        "summary": "Controlling the impact of particle suspension droplets on a substrate is essential for applications such as inkjet printing, additive manufacturing, and surface cleaning, yet how microscopic interactions among particles determine macroscopic behaviours of suspension droplets remains poorly understood. Here, we develop a coupled lattice Boltzmann and discrete element model that accounts for hydrodynamic, capillary and frictional interactions. We numerically investigate the impact dynamics of suspension droplets containing particle clusters on nonwetting surfaces. We show that varying particle volume fraction, initial gaps, and contact friction enables control of droplet impact outcomes, including bouncing, fast bouncing, and deposition. We find that small gaps strengthen normal contact loading, whereas increasing friction raises tangential loading towards saturation, promoting elastic energy storage and collective recoil. By quantifying the competition between elastic recovery and mechanical energy losses, we derive criteria distinguishing the three impact outcomes. An effective spring and damper model is further proposed to describe how particle arrangement changes collective recoil. Our findings may guide the design of suspension formulations for controlled deposition on nonwetting surfaces and rapid liquid detachment.",
+        "categories": [
+          "physics.flu-dyn"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48574": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48574",
+        "title": "Detecting a scalar source in turbulent flow over an open cavity: where and when should we measure?",
+        "authors": [
+          "Olga Majlingova"
+        ],
+        "summary": "Can downstream concentration measurements reveal a hidden scalar source in turbulent flow over an open cavity? We train neural networks on large-eddy simulations to detect and locate a source when inlet conditions are known but the instantaneous velocity field is unknown. From the outlet window alone, the networks detect most channel sources but few deep cavity sources. Detectability depends on measurement error and knowledge of the background. With simulated random and calibration errors, one cavity probe raises balanced accuracy from 0.784 to 0.871 on 640 validation runs. With eight probes, the first 20 snapshots give higher balanced accuracy than the last 20, but the full record improves detection of deep sources. In a separate, preplanned test on 444 runs in 64 unseen flows, balanced accuracy at a common threshold was 0.774 for the window alone, 0.913 with eight probes at mid-depth and 0.936 with two rows of four. The difference between the two layouts was inconclusive (0.023, 95% interval -0.002 to 0.051). The depth-specific estimates suggest a trade-off. With two rows, sensitivity rose from 66 to 94% near the cavity mouth and fell from 94 to 90% below mid-depth. In a separate threshold-transfer experiment with new turbulence realizations and familiar inlets, two rows detected 96% of sources compared with 85% for the mid-depth row at layout-specific thresholds chosen on validation to limit false alarms to 5%. Each layout gave one false alarm in 64 source-free runs. All results concern an initially scalar-free domain.",
+        "categories": [
+          "physics.flu-dyn",
+          "cs.LG"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48540": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48540",
+        "title": "No effective Reynolds number replaces the viscosity law in the viscous shock tube",
+        "authors": [
+          "Ehsan Roohi",
+          "Stefan Stefanov"
+        ],
+        "summary": "The viscous shock tube is a standard test of Navier--Stokes solvers. \\href{https://doi.org/10.1017/jfm.2026.11797}{Zhang \\& Xu (\\textit{J. Fluid Mech.}, vol. 1038, 2026, A44)} proposed it for kinetic methods: at Reynolds numbers $\\Rey=50$ and $100$ their solutions of Shakhov's relaxation model differ from Navier--Stokes solutions by $1$--$2$\\,\\% in wall density (kinetic effects). They assume constant viscosity, but the viscosity of a gas increases with temperature (the viscosity law), and temperature varies more than sevenfold in the tube. We solve the Navier--Stokes equations, the relaxation model and, for nitrogen, the full Boltzmann equation, whose viscosity follows from the force between molecules. Constant viscosity predicts a separation that nitrogen does not have: at $\\Rey=50$ the gas flowing back along the wall behind the reflected shock separates a second time (onset at $\\Rey\\approx\\Wrc$). In nitrogen this hot gas, more viscous and slower, does so only above $\\Rey\\approx\\Wrn$, with slip above~\\Wrk. No constant viscosity, hence no effective Reynolds number, replaces the viscosity law: the one closest in wall density keeps the second separation, and those without it put the shock's triple point too high. More viscous cold gas ahead of the shock raises this point, more viscous hot gas behind lowers it; the viscosity law makes only the hot gas more viscous. At $\\Rey=50$ the viscosity law changes wall density and shear stress by \\Vw\\ and \\Stwl\\,\\% on average; kinetic effects, mostly slip, change them by \\Nw\\ and \\Stwk\\,\\% and dominate only early. Tests of kinetic methods should include the viscosity law.",
+        "categories": [
+          "physics.flu-dyn"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48442": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48442",
+        "title": "Sparse-sensing higher-order dynamic mode decomposition: matrix and tensor low-cost formulations for fluid and urban flow",
+        "authors": [
+          "Arindam Sengupta",
+          "Jose Miguel Perez",
+          "Soledad Le Clainche"
+        ],
+        "summary": "Higher-order dynamic mode decomposition (HODMD) is a commonly used method for identifying the coherent structures and temporal dynamics of complex flows. However, it starts from a decomposition of the full data set, which becomes expensive as the grid resolution and the number of variables grow. This work introduces low-cost HODMD, a sparse-sensing framework that computes the decomposition from a small set of sensor points and then recovers the full-resolution modes by projection. Two versions are presented: a matrix-based version (lcHODMD), built on low-cost singular value decomposition (lcSVD), and a tensor-based version (lc-mdHODMD), built on low-cost higher-order singular value decomposition (lcHOSVD). To the authors' knowledge, this is the first time sparse sensing has been combined with HODMD. The bases obtained from the sensors are carried, and the DMD modes are then lifted back to the full domain by a single projection, so the spatial bases are never computed from the full field. The framework is tested on two flows of different nature, a laminar three-dimensional cylinder wake and a turbulent flow through a two-building street. The sensors cover about 6\\% of the grid points in the cylinder case and 4\\% in the two-building case, with compression ratios of $17\\times$ and $25\\times$, respectively. Both versions recover the leading modes and velocity fields of their full-data counterparts. lcHODMD runs about $21\\times$ faster than HODMD for the cylinder and $27\\times$ faster for the two buildings, whereas lc-mdHODMD gains only 1.5--1.7$\\times$ over mdHODMD. However, the tensor version reduces each spatial direction independently, so it can handle directions with different noise levels or numbers of sensors, as in real monitoring networks.",
+        "categories": [
+          "physics.flu-dyn"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48399": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48399",
+        "title": "Principled generative data assimilation through interacting particle sampling",
+        "authors": [
+          "Zhuo-Ran Liu",
+          "Baris Turan",
+          "Wolfgang Nowak",
+          "Heng Xiao"
+        ],
+        "summary": "Predicting complex systems requires assimilating observations into physical simulations. However, with sparse observations, a single state estimate conceals its uncertainty. Such uncertainty is quantified in Bayesian data assimilation using a physical prior. In generative data assimilation, this prior comes from a pretrained diffusion model. Unfortunately, existing methods for conditioning such models often capture the posterior mean but not the full distribution; consequently, principled data assimilation that samples the full posterior remains elusive. To overcome this difficulty, we propose the generative interacting particle sampler (GenIPS), inspired by ensemble-variational assimilation. GenIPS first draws each particle towards observations via a Kalman update informed by the model's denoising uncertainty. These particles then interact through a shared ensemble covariance guiding Langevin sampling of the posterior. Across benchmarks, turbulence, weather and groundwater, GenIPS matches or surpasses competing methods in accuracy, with better-calibrated uncertainty overall. Such calibrated uncertainty can bring generative data assimilation closer to operational forecasting.",
+        "categories": [
+          "physics.flu-dyn",
+          "cs.LG",
+          "stat.ML"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48280": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48280",
+        "title": "Shear-driven instability of shock fronts at high density ratio",
+        "authors": [
+          "William Béthune"
+        ],
+        "summary": "A planar shock in a perfect gas is stable. Yet bow shocks ripple when the gas is strongly compressed, and so do the spiral arms of model galaxies; no known local theory predicts the onset, growth rate or wavelength of these ripples. I show that the shear left behind a shock front can destabilize it. I treat its linear stability for short ripples, analytically in the limit of strong compression and numerically otherwise. A deformed front sheds vorticity, and the shear keeps this vorticity in phase with the ripple. A closed-form dispersion relation follows: a shock of high density ratio is unstable whenever the gas behind it is sheared, whatever the origin of the shear, and its fastest ripple grows at about half the shear rate. A curved shock creates this shear itself, but its curvature also takes back part of the growth: ripples grow only beyond a critical density ratio, 10 to 12 on a sphere and 12 to 15 on a cylinder at Mach 10. Where tested, the instability is convective: the front amplifies upstream disturbances. Viscous damping hardly matters at high Reynolds numbers. Free-flight experiments on spheres report ripples above this threshold, but none measured their wavelength or growth. For model spiral arms, sheared by rotation, the theory recovers published growth rates within 10% for strong arms only. Linear and local, it gives wavelengths, growth rates and thresholds that can help tell physical ripples from numerical ones and guide future experiments.",
+        "categories": [
+          "physics.flu-dyn",
+          "astro-ph.GA"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48255": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48255",
+        "title": "Viscous Stability Analysis for Airblast Atomizers at High Weber Numbers",
+        "authors": [
+          "Marcos Gómez-Redondo",
+          "Daniel Martínez-Ruiz",
+          "Enrique Flores-Montoya"
+        ],
+        "summary": "We develop a linear stability analysis for a swirling viscous annular liquid sheet surrounded by two swirling gas streams, a representative configuration of airblast atomizers. The linearized equations are discretized across the three flow regions and solved as a generalized eigenvalue problem. We focus on high Weber numbers of order $10^{3}$ to $10^{4}$, characteristic of aeronautical combustion chambers. The viscous analysis is validated against an inviscid closed-form dispersion relation. To evaluate this relation at high Weber numbers, we combine exponentially scaled Bessel functions and Debye uniform asymptotic expansions. The stability is computed for Weber numbers between $10$ and $10^{4}$ and Reynolds numbers between $10^{2}$ and $10^{5}$. Viscosity reduces the maximum growthrate and shifts the most unstable mode toward lower wavenumbers. This effect is more pronounced at high Weber numbers, with a growthrate reduction of $61\\,\\%$ at $We=10^{4}$ and $Re=10^{4}$. An energy budget quantifies the contribution of each effect to the growthrate. At low Weber numbers, the forcing on both interfaces contributes to the two unstable modes, the well-known sinuous and varicose modes. Above $We$ of about $50$-$100$, the interfaces decouple and each mode is driven by a single interface.",
+        "categories": [
+          "physics.flu-dyn"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48009": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48009",
+        "title": "Front-Attached Integral-Transform Solution of Premixed Flames Propagating in Adiabatic Planar Channels",
+        "authors": [
+          "Vinicius Maron Sauer"
+        ],
+        "summary": "Premixed flames in channels with gaps comparable to the flame thickness curve under flow shear, with flame temperature and burning rate varying across the gap. Gap-averaged models remove this structure, whereas transverse expansions developed for plug flow do not readily extend to curved fronts. This work analyzes the steady, constant-density problem between adiabatic walls using a generalized integral transform in a front-attached coordinate system, where any single-valued flame sheet follows a coordinate line. At leading order, the reaction zone is represented by a flame sheet with a local Frank-Kamenetskii closure, with the ordering assumptions checked a posteriori. The outer fields are expanded in a fixed orthonormal basis of transverse diffusion eigenfunctions, representing shear and curvature through small coupling matrices. This reduces the analysis to a compact boundary-value problem for the modal amplitudes, front coefficients, and speed, solved in a fraction of a second per flame. The implementation is verified against closed-form solutions, conservation and energy balances, and refinement studies. Symmetric flame speeds agree with published finite-rate calculations within modeling uncertainty. Parameter sweeps decompose the burning rate into front area and arclength-averaged burning strength. For non-unit Lewis numbers, the change in burning strength is comparable to or greater than the increase in front area. Burning strength increases for Lewis numbers below unity and decreases above unity, along with the flame-temperature departure at the walls, where the front is convex toward the fresh gas, consistent with preferential diffusion.",
+        "categories": [
+          "physics.flu-dyn"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47922": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47922",
+        "title": "BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws",
+        "authors": [
+          "Anju Bedwal",
+          "Naga Raju Gande",
+          "Alexander Heinlein"
+        ],
+        "summary": "Physics-informed neural networks (PINNs) represent the solution by a smooth function and penalize the strong-form residual pointwise, whereas solutions of hyperbolic conservation and balance laws may be discontinuous and satisfy the equations only in a weak sense. Uniform pointwise enforcement near shocks and contact discontinuities can therefore smooth the predicted solution excessively. We propose BLEND-PINN (Bi-network, Learned, Equation-wise, Normalized, Detached), a physics-informed neural network in which a solution network approximates the physical state, while an auxiliary network learns bounded, equation-wise weights for the governing residuals. The auxiliary network is driven only by detached, normalized descriptors of the predicted solution, namely spatial gradients, local state variations, and flow compression; neither a prescribed weighting function nor the residual itself is used as input. A positive weight floor and a normalized loss keep every equation active throughout the domain, while enforcement is relaxed where the descriptors are large. The method is evaluated on one- and two-dimensional shallow water, Burgers, and Euler problems involving shocks, contact discontinuities, rarefactions, source terms, and high-frequency oscillations, including the Woodward--Colella interacting blast waves. Ablation studies on the dam-break and Shu--Osher problems compare the learned weights with unit weights and examine the contribution of each descriptor.",
+        "categories": [
+          "physics.flu-dyn",
+          "cs.LG",
+          "math-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47793": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47793",
+        "title": "Finite electrohydrodynamic deformation of drops with viscous interfaces",
+        "authors": [
+          "Ali Gürbüz",
+          "Debasish Das",
+          "Y. N. Young",
+          "Herve Nganguia",
+          "On Shun Pak"
+        ],
+        "summary": "The deformation of a liquid drop by an electric field is a longstanding problem in interfacial fluid mechanics. In many natural and engineered systems, fluid interfaces carry adsorbed proteins, lipids, polymers, or colloidal particles and can sustain appreciable interfacial viscous stresses. The present work represents a first step toward a systematic numerical investigation of the effects of surface shear and dilatational viscosities on the electrohydrodynamics of drops undergoing finite deformation. We couple the Taylor-Melcher leaky-dielectric model with the Boussinesq-Scriven constitutive equation for the interface and solve the resulting electrohydrodynamic problem using a three-dimensional spectral boundary integral method. We benchmark our numerical approach against existing small-deformation theory for viscous interfaces and previous numerical simulations of clean drops. We then extend the investigation to the finite-deformation regime, where nonlinear coupling among drop shape, electric stresses, and interfacial flow becomes significant. Three canonical configurations are considered: prolate drops with equator-to-pole circulation, prolate drops with pole-to-equator circulation, and oblate drops. Across these configurations, we examine the individual and combined effects of the two surface viscosities on drop deformation. Our results reveal the distinct roles of surface shear and dilatational viscosities in regulating electrohydrodynamic circulation and drop deformation. We further examine the extent to which the physical mechanisms identified through small-deformation theory can account for the observed behavior at finite deformations.",
+        "categories": [
+          "physics.flu-dyn",
+          "cond-mat.soft"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47528": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47528",
+        "title": "Electrified Flow on an Externally Wetted Needle in Miniature Liquid Metal Ion Sources",
+        "authors": [
+          "Sandra M. Troian",
+          "Cheolmin Im"
+        ],
+        "summary": "Miniature liquid metal ion sources for space micropropulsion applications consist of small modular platforms with tens to hundreds of periodically arranged microemitter needles externally wetted by metal propellant drawn from a common reservoir. The sharp wetted tips, each centered near apertures in a grounded extractor electrode, incur field strengths of the order of GV/m. In less than a few microseconds, the apex of a small protrusion accelerating toward the extractor aperture attains the field evaporation point to undergo emission. Details of the flow preceding emission remain scarce due to significant challenges with flow visualization. To help address this problem, we have conducted a numerical study modeled on realistic systems to examine the influence of initial liquid thickness, needle tip curvature radius and applied potential on the electrohydrodynamic flow. High resolution tracking of the liquid/vacuum interface near the tip region reveals five possible configurations: single on-axis or off-axis coronal protrusion, amplitude-modulated instability in the thin and thick regime and electrified drainage. All protrusions remain confined to a small characteristic radius given by a simple sum, whose boundary lies downstream of an interface stagnation ring. Tracking of the interface speed, Maxwell pressure and capillary pressure at the needle tip confirms two stage evolution: relatively constant acceleration at early and intermediate times followed by explosive amplification resembling finite time blowup in flat layer systems. A composite map of all results makes plain the link between liquid pattern and initial Reynolds and Weber numbers.",
+        "categories": [
+          "physics.flu-dyn",
+          "physics.app-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47524": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47524",
+        "title": "How dissipative can Oldroyd-B?",
+        "authors": [
+          "David Goluskin"
+        ],
+        "summary": "A mathematical approach called the background method has been used to derive bounds on turbulent averages in a number of fluid models governed by the Navier-Stokes or Boussinesq equations. For the first time, Chen et al. (J. Fluid Mech. 1038:A26, 2026) have extended this approach to a viscoelastic model, where the conformation tensor brings new difficulties but also new flexibility in the method. They obtain bounds on mean dissipation in a regime of strong inertial turbulence with weak viscoelasticity. This raises the open challenge of treating strongly viscoelastic fluids, where the mathematical impediment resembles the impediment to surpassing the energy method in stability analysis.",
+        "categories": [
+          "physics.flu-dyn"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47285": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47285",
+        "title": "Strain-driven drop breakup in turbulence",
+        "authors": [
+          "Ianto Cannon",
+          "Daniel Morón",
+          "Alberto Vela-Martín",
+          "Marc Avila"
+        ],
+        "summary": "We investigate the mechanisms of drop breakup in homogeneous isotropic turbulence using 200 direct numerical simulations at Taylor microscale Reynolds number $\\mathrm{Re}_λ= 58$ and Weber number $\\mathrm{We} = 1.82$. We characterise three distinct stages in drop evolution: equilibration, dynamic equilibrium, and breakup. The survival likelihood follows an exponential decay with rate $κ= 0.24/t_d$, where $t_d$ is the eddy turnover time at the drop diameter $d$. Analysis of the turbulent strain field reveals that breakup is preceded by high-intensity extensional strain events occurring approximately $1.0t_d$ before fragmentation. During this critical period, the drop's principal axis aligns strongly with the extensional direction of the flow, reaching a maximum length of $3.68d$ at breakup. The drop's deformation response to the straining flow exhibits a time lag of $0.122t_d$. These results provide new insights into the coupling between turbulent strain and interfacial dynamics, thereby paving the way for the development of accurate reduced-order models of drop breakup.",
+        "categories": [
+          "physics.flu-dyn"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47279": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47279",
+        "title": "Quadrupolar electrodeformation as a probe of membrane viscosities at coincident relaxation rates",
+        "authors": [
+          "Mengren Wu",
+          "Zijian Liu",
+          "Julian Olszewski",
+          "Jie Xu"
+        ],
+        "summary": "The shear and dilatational surface viscosities of a capsule membrane set two relaxation rates that coincide for a homogeneous incompressible viscoelastic sheet. Near coincidence, one shape mode constrains only one combination of the viscosities to first order. We show theoretically how to distinguish them when the elastic moduli are known. A quadrupolar electric field drives modes of degrees two and four at the same modulation frequency. For normal traction without tension or liquid resistance, the apparent rate of each mode is a weighted geometric mean of the membrane rates to first order. The weights differ between modes, preserving first-order sensitivity to the viscosity ratio. When the area modulus is three times the shear modulus, the apparent rates differ by only about 5% of the difference between the membrane rates. In the conduction limit, tangential traction equalizes the weights along a curve in the plane of conductivity and permittivity ratios. The pair loses first-order sensitivity on this curve regardless of the modulus ratio. The dielectric limit avoids this loss when the permittivities differ. For an oil-filled capsule of radius 100 micrometers in water, we generate synthetic spectra including liquid resistance. A calibrated load ratio allows us to fit tension and both viscosities jointly. At coincidence, 1 nm amplitude noise gives a standard deviation of 0.07 in the logarithm of the fitted rate ratio. In a separate calculation, extrapolation from two field strengths reduces the bias from finite deformation. These predictions await experimental test.",
+        "categories": [
+          "physics.flu-dyn",
+          "cond-mat.soft"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48672": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48672",
+        "title": "A graphon model of gravitational fingering: well-posedness and infinite propagating terraces",
+        "authors": [
+          "Yulia Petrova",
+          "Sergey Tikhomirov",
+          "Yalchin Efendiev"
+        ],
+        "summary": "We study gravitational fingering for two miscible fluids that move in a family of vertical tubes and exchange mass between them. The aims of the paper are threefold. First, we introduce a nonlocal model of gravitational fingering on a graphon for a measurable family of tubes with transverse connections described by a connected graphon. Second, we prove global well-posedness of the equivariant model, in which all tubes interact in the same way. The solution satisfies a maximum principle due to the upwind choice of the transverse flux. Third, we show that the mixing zone can have a rich structure: we construct propagating terraces, that is, consecutive traveling waves separated by regions of constant intermediate concentrations. For two tubes we recover the known terrace of two traveling waves, for $N$ tubes of positive weight we obtain $N$ waves, and for a partition of the tubes into infinitely many groups of positive weight we obtain infinitely many waves.",
+        "categories": [
+          "math.AP",
+          "math.DS",
+          "physics.flu-dyn"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48146": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48146",
+        "title": "Making Fluids Odd",
+        "authors": [
+          "Ziqi Wang",
+          "Xander de Wit",
+          "Michel Fruchart",
+          "Vincenzo Vitelli",
+          "Federico Toschi"
+        ],
+        "summary": "In ordinary fluids, viscosity resists shear and dissipates energy. When mirror and time-reversal symmetries are broken, however, shear can also generate a transverse stress that redirects momentum without dissipation, a response known as odd viscosity. Although odd viscosity has been identified in complex fluids composed of spinning colloids and magnetized particles, its realization and control in ordinary fluids, including incompressible ones, remain challenging. Here we uncover a hydrodynamic mechanism that generates odd viscosity in any fluid surrounding a collection of spinning objects, rather than in the fluid composed of the spinning objects themselves. The key ingredient is fluid inertia that couples the swirl around individual spinning particles to the surrounding shear flow. This generates odd viscosity without requiring interparticle interactions or particle inertia. From this mechanism, we derive a generalization of Einstein's formula for the spin-dependent odd viscosity of dilute suspensions and validate it against particle-resolved simulations. For magnetically driven particles, shear-induced particle rotation modifies the inertial contribution, while the delayed response of their magnetic moments introduces a competing contribution to odd viscosity that survives even without fluid inertia. Remarkably, the competition between these mechanisms makes it possible to tune both the magnitude and sign of odd viscosity while keeping the particle spin nearly unchanged. Magnetic fields enable fine spatiotemporal control of odd viscosity, opening up new avenues to program fluid dynamics from within, with potential applications ranging from interfacial dynamics to turbulence control.",
+        "categories": [
+          "cond-mat.soft",
+          "physics.flu-dyn"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47895": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47895",
+        "title": "Coupled Ballistic, Diffusive, and Viscoelastic Surface Transport under Low-Energy Noble-Gas Irradiation",
+        "authors": [
+          "Yang Zhang"
+        ],
+        "summary": "Under 0.1-2.0 keV noble-gas irradiation (He, Ar), cascades terminate within nanometers of the surface: timeless Binary Collision Approximation (BCA) models omit physical timescales, desorption, and topographic feedback, while continuum thin-film theories omit nonequilibrium ballistic sources. We formulate a conserved two-window interface preserving the BCA kernel with ballistic traversal ($t_{\\mathrm{bal}}\\sim 10^{-14}$ to $10^{-13}$ s) and thermal-spike cooling ($t_{\\mathrm{spike}}=R_s^2/(4D_{\\mathrm{th}})\\sim 10^{-14}$ to $10^{-12}$ s) envelopes, extending Orchard's arbitrary-thickness Newtonian law to a phase-gated corotational Jeffreys (Jaumann) closure benchmarked against Oldroyd-B. Across 1,901 conserved 300 K simulations (10-seed ablation, Deborah-number phase diagram, and $10^{16}$ cm$^{-2}$ symmetry ensemble for Ar$\\to$Si and He$\\to$Si, Cu, Fe, W, plus $10^{17}$ cm$^{-2}$ runs on 6.4 and 40 nm domains), coupled transport separates two regimes. For 0.1-2.0 keV He on Cu, Fe, and W, outgassing and bubble trapping cut retention 7-60 percentage points below the decoupled BCA ceiling ($1-R_N$) and reveal mass-dependent thresholds: Cu and Fe rise above 0.1 keV; W stays at zero through 0.5 keV, initiates $\\langle 100\\rangle$ seed-bubble amplification at 1.0 keV (0.29), and reaches 0.52-0.56 at 1.5-2.0 keV (Si>Fe>Cu>W). Phase-gating viscoelasticity to amorphous layers prevents spurious GPa-scale Window I stress on crystalline metals without altering retention. For 0.25-2.0 keV Ar$\\to$Si, viscoelastic memory drives a pulse-shape-insensitive transition from Newtonian damping ($De\\ll 1$) to elastic rebound ($De\\gg 1$); at $De=25$, corotational Jeffreys stays bounded with exact planar symmetry ($|N_2|/N_1=0.5$), while Oldroyd-B breaks symmetry in 10/10 seeds by $10^{16}$ cm$^{-2}$ and diverges repeatedly at $10^{17}$ cm$^{-2}$.",
+        "categories": [
+          "cond-mat.mtrl-sci",
+          "cond-mat.soft",
+          "physics.flu-dyn"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48872": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48872",
+        "title": "Nanostructured multi-mode optical fiber SERS probes using self-assembly of gold nanoparticles from atmospheric plasma synthesis",
+        "authors": [
+          "Anna Roccaforte",
+          "Ehsan Shakerinasab",
+          "Clara Zaccaria",
+          "Chiara Guidolin",
+          "Riccardo Fiorotto",
+          "Giacomo Cogo",
+          "Claudia Longo",
+          "Boris Kalinic",
+          "Alessandro Patelli",
+          "Filippo Pisano"
+        ],
+        "summary": "Fiber-based surface-enhanced Raman spectroscopy (SERS) is attracting increasing attention as a promising approach for remote, label-free, molecular spectroscopy. However, existing strategies for producing SERS-active fibers still struggle to provide accessible, scalable and versatile fabrication methods. To address these limitations, we present an approach based on low-temperature atmospheric plasma synthesis of uncapped gold nanoparticles and on a scalable integration onto multimode optical fiber tips. We describe the fabrication strategy and the morphology of the nanostructured fiber tips, using FDTD simulations to investigate the electromagnetic enhancement properties and quantitatively describe the role of interparticle interactions considering their spatial arrangement. We demonstrate that our probes can detect rhodamine 6G at concentrations down to 100 nM, with both excitation and signal collection performed through the fiber. As our approach enables fiber-SERS probes without lithographic nanopatterning, added nanoparticle capping agents, or high temperature processing, we view it as a promising contribution towards real-world applications of SERS through fiber.",
+        "categories": [
+          "physics.optics",
+          "physics.app-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48835": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48835",
+        "title": "Radial and rotational shear in spatial phase-shifting shearography for the inspection of bonded joints and cylindrical surfaces",
+        "authors": [
+          "Valentin Bastgen",
+          "Georg von Freymann",
+          "Michael Schuth"
+        ],
+        "summary": "We present a spatial phase-shifting shearography setup employing radial shear, realized by a Galilean lens arrangement in a Mach-Zehnder interferometer. Compared with conventional linear shear configurations, radial shear is particularly suited for detecting circumferentially oriented defects, such as delaminations along circular bond lines, as demonstrated on radially bonded rubber-metal joints. Extending the setup by a conical mirror with a 90° apex angle enables the inspection of the entire lateral surface of cylindrical specimens in a single measurement, where rotational and radial shear correspond to circumferential and axial shear on the lateral surface, respectively. Measurements on cylindrical specimens containing subsurface grooves demonstrate the direction-dependent sensitivity.",
+        "categories": [
+          "physics.optics"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48797": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48797",
+        "title": "Self-evolving AI agents acquire and transfer experimental know-how",
+        "authors": [
+          "Kailu Zhou",
+          "Abdur-Raheem Al-Hallak",
+          "Logan Sundaram",
+          "Ruhi Yusuf",
+          "Jianyao Gu",
+          "James Hu",
+          "Shawn Chen",
+          "Yulong Dong",
+          "Zheshen Zhang"
+        ],
+        "summary": "Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run experiments and retain guidance or experience across sessions, but it has yet to be shown that know-how acquired through their own physical investigations can be transferred to other agents to advance experimental research. Here we demonstrate eSPIRIT, a framework in which agents acquire, refine, and share both forms of expertise through a closed loop of modeling, experimentation, and self-evolution. Collaborating agents consolidate their know-how (lessons, tool coordination, and workflows) and data into a shared memory, which improved their performance on two physical platforms. On a quantum optical receiver, agents that restructured the decision logic matched the best machine-learned design with one-third of the hardware resources. Agents that inherited memory from a six-state task learned faster on an eight-state task, reaching the same error in less than half the time taken by agents without it. Measured on the hardware, a receiver designed with the learned workflow had an error 29% below that of the best conventional design and is, to our knowledge, the first experimental eight-state quadrature-amplitude receiver to surpass the standard quantum limit. On a coupled-ring photonic chip, agents starting from one human demonstration steered a Kerr comb through Turing-roll states to a soliton. With this memory, extended by a few runs on a second chip, agents also reached a soliton there, whereas agents without memory did not within an hour. These results establish that agents can make experimental know-how cumulative and transferable, a capability that has so far rested with human researchers.",
+        "categories": [
+          "physics.optics",
+          "cs.AI",
+          "quant-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48741": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48741",
+        "title": "Can a Sensorgram Remember More than a Refractive Index? Nonequilibrium Dynamics in Plasmonic Biosensing",
+        "authors": [
+          "Giuseppina Simone"
+        ],
+        "summary": "Disordered Ag-nanowire localized surface plasmon resonance sensorgrams for glycated hemoglobin (HbA1c) detection exhibit reproducible multi-component temporal structures that cannot be fully explained within conventional equilibrium refractive-index models; in particular, the quantification of the molecular target escapes from the classical theory. The HbA1c-associated contribution emerges at earlier times while displaying slower relaxation dynamics compared with naïve hemoglobin-associated kinetics, revealing the coexistence of distinct activation and interfacial relaxation pathways. Analysis of temporal derivatives, phase-space trajectories, characteristic peak times, and relaxation times aims to suggest that the plasmonic response originates from multiple competing nonequilibrium processes evolving on different timescales. The description of the structured temporal response relies on a phenomenological framework incorporating activation and relaxation dynamics. Dynamical redistribution pathways associated with heterogeneous adsorption, hydration-shell relaxation, and plasmonic coupling within spatially non-uniform electromagnetic environments, along with resonance shift, support molecular fingerprint. The findings suggest that sensorgrams contain molecular information hidden beyond conventional equilibrium optical observables, motivating a transition toward dynamical and time-resolved approaches in plasmonic biosensing.",
+        "categories": [
+          "physics.optics"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48488": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48488",
+        "title": "Radiative urban canyon cooling",
+        "authors": [
+          "Yi Zhang",
+          "Fan Yang",
+          "Minghao Dong",
+          "Yuan Wang",
+          "Peijian Lin",
+          "Chenxi Wang",
+          "Han Wang",
+          "Shengbiao Wu",
+          "Chaoran Wang",
+          "Chenglong She",
+          "Senji Li",
+          "Shuang Xia",
+          "Haoze Chen",
+          "Philip C. Y. Chow",
+          "Ling Yang",
+          "Jiawei Zhou",
+          "Bin Chen",
+          "Xiaobo Yin"
+        ],
+        "summary": "Deep urban canyons are among the most stubborn obstacles to alleviating urban heat. Even when all canyon surfaces are made of high-emissivity materials, non-uniform surface temperatures can still limit longwave heat escape through the canyon opening. Here we demonstrate that directional radiative control can enhance heat escape from non-isothermal urban canyons. Specular low-emissivity facades redirect ground-emitted infrared radiation towards the sky, while solar retro-reflectors return incident sunlight through the canyon opening. Compared to control canyons with high-solar-reflectance, high-infrared-emissivity materials, our model canyons achieved daytime ground cooling of up to 12 $^{\\circ}$C in outdoor experiments. Strikingly, the model canyon exhibits a lower ground temperature but a higher upward longwave irradiance through the canyon opening by over 120 W m$^{-2}$. When accounting for the retro-reflected solar radiation, the total outward radiative flux exceeds that of the control by over 150 W m$^{-2}$. The angle-dependent solar response provides passive seasonal selectivity. District-scale simulations of a Hong Kong neighbourhood predict approximately 2.0 $^{\\circ}$C of summer ground cooling, with a smaller potential winter cooling penalty. These findings show how directional control of shortwave and longwave radiation can reshape the energy balance of deep urban canyons.",
+        "categories": [
+          "physics.optics",
+          "physics.app-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48487": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48487",
+        "title": "Skyward-routing radiative cooler for urban heat mitigation",
+        "authors": [
+          "Weifeng Meng",
+          "Fei Xie",
+          "Tianrui Mu",
+          "Sishu Ai",
+          "Mingda Ge",
+          "Hao Pan",
+          "Jiawei Wang",
+          "Yang An",
+          "Kuilong Song",
+          "Caiyan Qin",
+          "Fuqiang Wang",
+          "Yong Shuai",
+          "Wei Li"
+        ],
+        "summary": "Radiative cooling is a promising passive strategy for dissipating heat into outer space. However, existing radiative coolers face a fundamental challenge in urban heat mitigation. Their specular or diffuse reflection can intensify solar trapping, while omnidirectional thermal emission facilitates longwave radiative exchange with hot canyon surfaces. These effects limit facade cooling, elevate ground temperatures, and increase pedestrian-level radiant heat exposure. Here, we introduce a skyward-routing radiative cooler that addresses this challenge by directing reflected sunlight and thermal emission toward the sky, thereby enhancing facade cooling and improving pedestrian thermal comfort. Compared with conventional diffuse and specular radiative coolers, respectively, our cooler achieves daytime-average reductions of 1.9 and 5.3 °C in facade temperature, 5.5 and 17.5 °C in ground temperature, and 9.7 and 17.7 °C in pedestrian-level mean radiant temperature. A newly developed ray-tracing-coupled urban canopy model further demonstrates that these benefits persist across diverse canyon morphologies and climates. Our work addresses the fundamental challenge in radiative cooling for urban heat mitigation by manipulating radiative energy flows in complex urban environments, opening a new pathway toward climate-resilient and sustainable cities.",
+        "categories": [
+          "physics.optics",
+          "physics.app-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48400": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48400",
+        "title": "Ultrafast all-optical chiral control of an atomically thin lens",
+        "authors": [
+          "Marios Maimaris",
+          "Andrea Schirato",
+          "Qitong Li",
+          "Giulia Crotti",
+          "Mert Akturk",
+          "Joao Paulo Berenguer",
+          "Fang Liu",
+          "Giuseppe Strangi",
+          "Giuseppe Della Valle",
+          "Giulio Cerullo",
+          "Mark L. Brongersma",
+          "Margherita Maiuri"
+        ],
+        "summary": "Excitonic materials offer a route to dynamic and chiral flat optics in which the intrinsic electronic dynamics of the constituent material provide additional control over geometrically defined optical functions. Monolayer transition-metal dichalcogenides are especially attractive in this context, as their resonances combine strong optical dispersion and femtosecond dynamics with helicity-dependent light-matter interactions. Here, we show that nonequilibrium exciton and valley dynamics in monolayer WS$_{2}$ directly control the focusing response of an atomically thin zone-plate lens. Using femtosecond pump-probe microscopy, we resolve reversible changes in focusing efficiency on sub-picosecond timescales. B-exciton excitation produces a spectrally selective modulation that reverses sign across the A-exciton resonance, approaching 30% in magnitude at a pump fluence of 10 $\\unicode{x00B5}$J cm$^{-2}$. A nonequilibrium model, constrained by transient absorption spectroscopy and coupled to full-wave simulations, reveals that the response arises predominantly from the dispersive component of the photoinduced excitonic susceptibility. Circularly polarised excitation further imprints valley selectivity onto the focusing response, producing transient focusing circular dichroism that decays within 1 ps, consistent with rapid valley depolarisation. These results establish a route to ultrafast chiral flat optics, in which the dynamics of an excitonic material impart spectral, temporal and helicity-dependent tunability to a geometrically encoded optical function.",
+        "categories": [
+          "physics.optics",
+          "cond-mat.mes-hall",
+          "cond-mat.mtrl-sci"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48253": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48253",
+        "title": "Longitudinal Plasmon Echoes Link Slow Light and Attenuation in Chiral Edge States",
+        "authors": [
+          "Jie Xu",
+          "Mengting Yang",
+          "Qian Shen",
+          "Yun You",
+          "Yamei Luo",
+          "Kosmas L. Tsakmakidis"
+        ],
+        "summary": "Spatial dispersion is usually expected to vanish as the hydrodynamic velocity $β\\to 0$. Here, we show that in photonic crystals of magnetized semiconductor cylinders, chiral edge modes couple to rod-confined longitudinal plasmons at a local rate scaling as $β$ while the radial return time grows as $1/β$. In lossless arrays, coherent echoes cancel $β$ and yield a finite asymptotic slow-light floor up to $8.6\\times$ slowdown as $β\\to 0$. We further show across square and triangular lattices that when collisions or radius disorder suppress echoes, the same local coupling sets the excess attenuation.",
+        "categories": [
+          "physics.optics"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48227": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48227",
+        "title": "Sparse photonic glasses rival the colour saturation of opals without iridescence",
+        "authors": [
+          "Ullrich Steiner"
+        ],
+        "summary": "Photonic glasses, disordered packings of dielectric spheres, produce angle-independent structural colour, but their colour is weakly saturated. The best measured films reach a CIELAB chroma of only $C^{*} \\le 24$, whereas the blue scales of the longhorn beetle A. graafi reach $C^{*}\\approx 35$ with chitin spheres packed at a volume fraction of only 0.55. Combining colloidal simulations with full-wave optics and a single colorimetric analysis of all spectra, this work determines which packing maximises saturation and how it can be made. For a frozen charged colloidal liquid, saturation peaks in the blue at a volume fraction $φ\\approx 0.3$, far below sphere jamming ($φ\\approx 0.64$), and reaches $C^{*} = 63$, compared with $C^{*}\\approx31$ for a maximally random jammed packing. Arresting the liquid without moving the particles constrains the volume fraction: small oppositely charged partner particles switched on by a trigger arrest the liquid at $φ= 0.45$ with an unchanged structure factor and yield $C^{*} = 52$. Supercritical drying lowers $C^{*}$ to 44, still above the beetle. The same structure, enlarged and loaded with a sharp-edged short-wavelength absorber, gives saturated green and red. The explored cadmium chalcogenide nanocrystals are outperformed by the non-toxic carotenoid lutein (green, $C^{*} = 68$) and the low-toxicity Pigment Red 254 (red, $C^{*} = 52$), with colour purity up to 0.78. In the green and red, these glasses match or exceed the chroma of opals ($C^{*} = 59$ and 51), without their iridescence.",
+        "categories": [
+          "physics.optics",
+          "cond-mat.soft"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48190": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48190",
+        "title": "Numerical evidence of the fat tails of the probability density function of the intensity of the light propagating in a turbulent atmosphere",
+        "authors": [
+          "Igor V. Kolokolov",
+          "Alexander O. Korotkevich",
+          "Vladimir V. Lebedev",
+          "Nikolai G. Masnev",
+          "Ivan A. Vointsev"
+        ],
+        "summary": "We solve a critical problem of determining the probability of optimal fluctuation of atmosphere along the optical path, which enables delivery of significant part of laser radiation to the target. The problem is directly related to currently actively developed anti-drone defense technology. The work is on the border of optical and statistical physics, using classical approaches of fluid dynamics. In order to resolve nongaussian tails of intensity probability distribution function (PDF) enormous ensemble of hundreds of millions realizations was computed and processed. %We present results of numerical simulations of light propagation through a turbulent medium, using the parabolic equation for the wave envelope. The parallelized method of random phase screens is used, based on the approximation of statistically independent phase shifts at screens oriented perpendicular to the propagation direction. A periodic setup is used in the lateral directions, with the initial signal profile approximately flat in the main part of the simulation box. We examined accurately the regimes of moderate and strong scintillations. The numerical data, based on averaging over a massive ensemble of $10^{8}$ realizations, revealed fat tails of the PDF, which are characterized by stretched exponents. Their values are in good agreement with recent theoretical predictions. Not only both analytically predicted PDF tails were confirmed, but their ranges of applicability were significantly extended.",
+        "categories": [
+          "physics.optics"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48185": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48185",
+        "title": "Spatial frequency multiplexing for wavefront retrieval",
+        "authors": [
+          "P. S. Karavelas",
+          "A. K. Spiliotis",
+          "P. G. Savvidis"
+        ],
+        "summary": "Spatial light modulators (SLMs) can both measure and correct optical aberrations in situ, yet the aberrations they compensate can drift with temperature and mechanical relaxation, thus calibration must be fast enough to be repeated between experiments. Same-path interferometry, in which probe apertures on the SLM interfere with a reference aperture, offers interferometric accuracy without an external reference arm or active stabilization, but this requires one image per displayed aperture, making the method impractically slow. Here, we accelerate this process by multiplexing multiple apertures/probes in a single camera image. Each reference-probe pair writes a fringe pattern at a distinct spatial frequency given by their separation, allowing the extraction of the amplitude and phase information of many wavefront points on a single Fourier transform. Subsequently, a second image recorded with a $π$-phase-shifted reference cancels all probe-to-probe crosstalk exactly, rendering the number of apertures per frame limited only by the resolution of the Fourier plane. Our method shortens the duration of the calibration process by more than an order of magnitude, with negligible loss in accuracy, as demonstrated by restoring the point-spread function and intensity profile of a vortex beam.",
+        "categories": [
+          "physics.optics",
+          "physics.app-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48176": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48176",
+        "title": "Observation of a periodic momentum space vortex-antivortex lattice from a triad polariton condensate",
+        "authors": [
+          "Soohong Choi",
+          "Hyoungdo Lee",
+          "Daegwang Choi",
+          "Olha Bahrova",
+          "Sergei Koniakhin",
+          "Yong-Hoon Cho",
+          "Hyoungsoon Choi"
+        ],
+        "summary": "While phase-locked polariton condensates can form macroscopic vortex lattices in real space, their spatial extent is fundamentally limited by the pumping geometry. Here, we demonstrate that this constraint is lifted in momentum space, where three phase-locked exciton-polariton condensates alone generate a vortex-antivortex lattice. By projecting three equidistant non-resonant pumping spots in an equilateral triangle geometry onto a GaAs-based microcavity, we induce a discrete and ballistic exciton-polariton phase-locked state in real space. We theoretically and experimentally show that this spatially phase-locked triad geometry yields a triangular lattice in reciprocal space and exhibits a phase winding of $\\pm 2π$ around every $K$ and $K'$ point, establishing a periodic vortex-antivortex lattice across the reciprocal space. The period of the vortex-antivortex lattice is adjustable, requiring only the engineering of the pump beam. This work demonstrates how discrete phase-locking in real space maps onto an extended complex topological network in momentum space.",
+        "categories": [
+          "physics.optics",
+          "cond-mat.mes-hall"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48157": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48157",
+        "title": "Photoluminescence of zero-dimensional emitters in anisotropic two-dimensional heterostructures",
+        "authors": [
+          "Cora Crunteanu-Stanescu",
+          "Mikhail M. Glazov",
+          "Jean-Michel Gérard",
+          "Jules Fraunié",
+          "Thomas Blon",
+          "Thomas Poirier",
+          "James H. Edgar",
+          "Vincent Jacques",
+          "Cedric Robert"
+        ],
+        "summary": "Calculating the photoluminescence intensity of zero-dimensional emitters embedded in two-dimensional materials is of prime importance for determining their brightness. In this work, we develop an analytical classical electromagnetic model for zero-dimensional emitters embedded in heterostructures containing both isotropic and anisotropic (birefringent) media. We validate the model against Finite-Difference Time-Domain (FDTD) simulations and demonstrate that birefringence significantly affects the results when emitters are in close proximity to absorbing layers, while our model reproduces FDTD results with minimal computational resources. Finally, we compare our simulations with experimental data and elucidate the origins of photoluminescence enhancement and quenching in practical device structures.",
+        "categories": [
+          "physics.optics",
+          "cond-mat.mes-hall",
+          "cond-mat.mtrl-sci",
+          "quant-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48120": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48120",
+        "title": "Interferometric Metrology of Spatiotemporal Free-Electron Vortices",
+        "authors": [
+          "Jing Li",
+          "Wu Wen",
+          "Yiqi Fang",
+          "Yunquan Liu"
+        ],
+        "summary": "Electron vortices have broad applications, but nearly all prior studies address only transverse phase singularities with longitudinal orbital angular momentum. Here, we show how to generate and characterize electron vortices in the space--time plane through two-stage electron--photon interactions. In our scheme, a near-field spatiotemporal optical vortex (generator) imprints space--time phase winding onto each energy sideband of a free-electron wavepacket via stimulated free-electron--photon interaction. We show that a second near-field spatiotemporal optical vortex (analyzer) with matched topological charge can read out the topological charge of the electrons. Importantly, global phase unwinding across multiple sidebands recovers inter-sideband quantum coherences, enabling reconstruction of the electron density matrix with $99.7\\%$ fidelity in the basis of transverse angular momentum. This work establishes a space--time topological degree of freedom for matter-wave vortices, opening avenues for multidimensional matter-wave tomography and selective sensing of ultrafast chiral near fields.",
+        "categories": [
+          "physics.optics",
+          "quant-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47993": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47993",
+        "title": "Spatiotemporal free-electron vortices",
+        "authors": [
+          "Yeyang Sun",
+          "Zetao Xie",
+          "Zehai Pang",
+          "Zhichao Ruan",
+          "Yi Yang"
+        ],
+        "summary": "Spatiotemporal optical vortices (STOVs), which host phase singularities in the coupled space-time plane and carry transverse orbital angular momentum, have opened new frontiers in structured-wave physics. Extending this topological paradigm to free electrons promises atomic-scale angular momentum transfer and unconventional dispersive wave-packet dynamics, yet a practical realization in an ultrafast electron microscope remains elusive. Here, we propose an all-optical scheme to generate and characterize spatiotemporal electron vortices (STEVs) via photon-induced near-field electron microscopy. By coupling femtosecond electron pulses to a STOV at a tilted dielectric membrane, the optical spatiotemporal phase singularity is coherently transferred onto discrete electron energy sidebands. Energy filtering then isolates tunable-order STEVs carrying the optical topological charge scaled by the sideband order. We further introduce an interferometric readout at a second membrane that maps the ultrafast phase winding onto delay-dependent fork-shaped fringe dislocations, directly revealing both the magnitude and sign of the electron topological charge. Finally, density-matrix simulations incorporating realistic electron energy spreads and free-space propagation confirm that the STEV persists as a robust coherence vortex with clearly resolved interferometric signatures.",
+        "categories": [
+          "physics.optics",
+          "cond-mat.mes-hall"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47969": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47969",
+        "title": "Ultrafast Anisotropic Optical Nonlinearity Enabled by a Strongly Coupled Dielectric Metasurface",
+        "authors": [
+          "Yingying Zhang",
+          "Jinhai Si",
+          "Xun Hou",
+          "Kuidong Wang"
+        ],
+        "summary": "Transient anisotropic optical nonlinearity plays a critical role in achieving polarization-related high-speed nonlinear photonic devices. However, current ultrafast anisotropic nonlinear optical strategies exhibit either strong nonlinear anisotropy, or large optical nonlinearity with limited anisotropy, or ultrafast nonlinear responses, simultaneously realizing these characteristics within a single platform is still challenging. Here, by taking advantages of anisotropic strong coupling between quasi-bound states in the continuum of high-index dielectric nanostructures and epsilon-near-zero mode of an indium tin oxide film, we achieve an order-of-magnitude enhancement in both second- and third-harmonic generation (SHG and THG), along with strong nonlinear anisotropy factors of 25 for SHG and 6 for THG, respectively. Such a large nonlinear anisotropy can also be observed in polarization-dependent pump-probe measurements, which further shows a temporal response of 600 fs. This study not only provides an efficient way for realizing large anisotropic nonlinear optical systems with femtosecond responses, but also offers opportunity for high-speed polarization-selective nonlinear nanophotonic devices.",
+        "categories": [
+          "physics.optics",
+          "physics.app-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47937": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47937",
+        "title": "Ultrathin Broadband PTD Symmetric Surfaces",
+        "authors": [
+          "Roee Geva",
+          "Raphael Kastner"
+        ],
+        "summary": "Tailoring electromagnetic reflections and controlling their polarization states have been longstanding research objectives. PTD symmetric systems are known to exhibit nonreflections into certain controlled modes. Realization of such systems, however, may pose significant technological challenges due to the need to synthesize magnetic or electric-magnetic materials with prescribed constitutive parameters over a wide frequency range. In this work, we propose an ultrathin, subwavelength periodic array of rectangular magneto-dielectric strips separated by air gaps as an approximate PTD-symmetric surface in the low-frequency regime, leveraging commercially available materials. An analytical homogenization model is developed to characterize the structure via effective electric and magnetic surface impedances, revealing the fundamental properties of PTD symmetric systems: bisymmetric transmission and polarization inversion upon reflection. The validity bounds and electromagnetic performance of the proposed framework are established analytically and validated via full-wave simulations. Finally, experimental measurements of a fabricated prototype across the 550-1400 MHz band demonstrate strong agreement with both analytical and numerical predictions.",
+        "categories": [
+          "physics.optics"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47480": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47480",
+        "title": "Open-quantum-system theory of superradiant crossovers in solid-state emitter arrays",
+        "authors": [
+          "David W. Facemyer",
+          "Nguyen Que Huong"
+        ],
+        "summary": "Observing collective emission in solid-state emitter arrays requires balancing subwavelength optical geometry against transition coherence. Here we connect these requirements through exact free-space density-matrix calculations for linear and compact arrays of four, six, and eight two-level emitters. By analyzing the concentration of radiative weight in the brightest collective channel and the initial emission-rate slope, we identify distinct radiative crossovers, including a multichannel superradiant interval within the six- and eight-emitter arrays studied. Mapping the boundaries onto the optical dot size and normalized surface gap decouples geometric accessibility from material-induced disorder. We show that while longer-wavelength PbSe dots permit larger physical separations than CdSe, representative room-temperature size distributions induce spectral mismatch far beyond the calculated disorder tolerance. In contrast, an experimentally motivated cryogenic O-band benchmark optimally combines favorable spacing with narrow linewidths: a compact six-dot array retains approximately $82.5\\%$ of its ideal excess peak enhancement under the adopted dephasing and static-mismatch stress test. These results quantify the coherence and geometric thresholds required for observable superradiant emission in finite solid-state emitter arrays.",
+        "categories": [
+          "physics.optics",
+          "quant-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.49158": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.49158",
+        "title": "Azimuthal Hanbury Brown--Twiss effect",
+        "authors": [
+          "Panagiotis S. Karavelas",
+          "Alexandros Spiliotis",
+          "Jacob Ngaha",
+          "Daniel E. Salazar",
+          "Natalia Armaou",
+          "Pavlos G. Savvidis",
+          "Fabrice P. Laussy"
+        ],
+        "summary": "We provide a comprehensive description of the founding effect of quantum optics---the Hanbury Brown--Twiss (HBT) effect of photon bunching from thermal light---in terms of a coalition of statistical confounders, as opposed to the textbook picture of bosonic correlations. Relying on the rich topology of vortices, we do so for the particular case of angular correlations of photons detected on the rim of a donut produced by admixing optical vortices of varying orbital angular momentum. This leads us to express the Azimuthal HBT (AHBT) as a product of its Harsanyi dividends, i.e., identifying synergies in correlations played as a cooperative but classical game.",
+        "categories": [
+          "quant-ph",
+          "physics.optics"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.49033": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.49033",
+        "title": "Classical field dynamics of polariton condensation: the role of dissipation",
+        "authors": [
+          "D. A. Saltykova",
+          "A. Kudlis",
+          "A. V. Yulin",
+          "I. A. Shelykh"
+        ],
+        "summary": "Exciton-polariton condensates combine coherent collective dynamics with continuous particle exchange and dissipation. Understanding their behaviour requires distinguishing the effects of coherent driving, reservoir-mediated feeding, and energy and spin relaxation. In this review, we discuss classical-field descriptions of these processes, starting from coupled exciton and photon fields and their reduction to effective lower-polariton Gross-Pitaevskii equations. We first consider resonantly driven polariton fluids. The external optical field fixes the phase of the directly driven mode, and interactions give rise to optical bistability, polarisation switching and a modified excitation spectrum. We then turn to non-resonant condensation, in which incoherent reservoirs supply particles to the condensate and influence its stability and collective excitations. Particular attention is given to the conditions under which reservoir dynamics can be eliminated and to the emergence of diffusive phase modes. Finally, we examine number-conserving energy relaxation, its influence on collective excitations and spatial mode selection, and its extension to spinor condensates. The resulting description distinguishes the physical origins and dynamical consequences of particle loss, energy redistribution and polarisation relaxation.",
+        "categories": [
+          "cond-mat.mes-hall",
+          "physics.optics"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48947": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48947",
+        "title": "Black-Hole and Expanding-Universe Regimes of Light in a Space-Time-Periodic Medium",
+        "authors": [
+          "Sajjad Taravati"
+        ],
+        "summary": "Analogue black holes and expanding universes are usually studied in separate systems. We show that one space-time-periodic medium, with modulated permittivity or permeability, hosts both regimes. Plane waves in it obey exactly the equation of a massless field in a spacetime whose scale factor is set by the refractive index. The modulation velocity selects the regime: periodic horizons or a homogeneous oscillating universe. Photon pairs leave mainly forward in the first and symmetrically in the second. Maxwell simulations confirm the classical signature, which is testable at room temperature.",
+        "categories": [
+          "gr-qc",
+          "physics.optics"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48875": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48875",
+        "title": "Entropy-Optimal Diamond Profiles",
+        "authors": [
+          "Zhaklin Ghazaryan",
+          "Armen Vagharshakyan"
+        ],
+        "summary": "Developing Tolkowsky's approach within exact geometrical optics, we formulate a quantitative model for maximizing the Shannon differential entropy of light reflected by a diamond profile across outgoing directions.\n  For a monochromatic ray entering normally through a flat face and reflecting once, we derive necessary and sufficient conditions for the reflected component to be transmitted into air. We prove that the entropy supremum is approached, though not attained, by nontrivial concave profiles uniquely realizing uniform angular laws; their slopes are inverse Abelian integrals, and in particular these curves are neither polygonal nor locally parabolic. Finally, we bound the fraction of incident power carried by higher-order internal reflections.",
+        "categories": [
+          "math.OC",
+          "physics.optics"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47829": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47829",
+        "title": "Spatial modes and the effect of angular filtering on noise in nondegenerate parametric down-conversion",
+        "authors": [
+          "Yifan Yang"
+        ],
+        "summary": "Bright twin beams can exhibit strong photon bunching in each beam and sub-shot-noise fluctuations in their photon-number difference. The correlations between beams enable precision measurements and quantum imaging, while the fluctuations within a beam can enhance nonlinear light--matter interactions. How does collecting only part of the emission affect these two properties of a quantum light source? We calculate the spatial coherence and photon statistics of two nondegenerate frequency bands produced by pulsed type-I parametric down-conversion. In a high-gain model with one transverse dimension, angular filtering reduces the effective number of signal spatial modes from 5.51 to 1.47. The signal autocorrelation $g_s^{(2)}$ increases from 1.18 to 1.67, even as the noise reduction factor of the photon-number difference falls from 0.883 to 0.796. A first-order Magnus approximation matched to the same signal brightness before filtering also predicts stronger bunching, yet predicts an increase in the noise reduction factor from 0.675 to 0.771. Comparing the noise with and without the filters thus tests whether a source model captures the spatial correlations available to a measurement.",
+        "categories": [
+          "quant-ph",
+          "physics.optics"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.49069": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.49069",
+        "title": "Disruption-induced sideways forces in tokamaks with multiple resistive walls",
+        "authors": [
+          "Denis V. Mironov"
+        ],
+        "summary": "The paper is devoted to the analytical calculation of the net lateral (sideways) force acting on conducting structures along a fixed horizontal direction in tokamaks. The approach extends the single-wall model [D. V. Mironov and V. D. Pustovitov, Phys. Plasmas 24, 092508 (2017)] to an arbitrary number $N$ of concentric resistive walls. A non-rotating kink mode is assumed to evolve as $\\exp(γt)$. The requirement that the sideways force on the plasma is negligible compared with that on the innermost wall couples the $(m,n)=(1,\\pm1)$ harmonics. The vacuum solutions are matched through thin-wall boundary conditions. The force on each wall depends on $\\{γτ_j\\}_{j=1}^N$, with resistive wall times $τ_j$. The $N=1$ limit recovers the original single-wall result cited above. In the coincident-wall limit, the net force reduces to the same result with an effective wall time $τ_{\\mathrm{eff}}\\equiv\\sum_{j=1}^{N}τ_j$. For $N=2$, the predicted force on the first wall agrees with that of the double-wall model [D. Abate et al., Plasma Phys. Rep. 52, 1109-1120 (2026)], while the prediction for the second wall differs. At fixed $γ>0$ and a given perturbation amplitude at the plasma surface, adding an outer wall reduces the magnitude of the force on the innermost wall. This effect is illustrated for $N=1,2,3$ using the wall parameters of the RFX-mod device [D. Abate et al., Nucl. Fusion 65, 026028 (2025)]. For $N\\ge2$, a critical radius is identified beyond which the force on a wall opposes that on the innermost wall. The individual wall forces may therefore partially or even completely cancel one another. Within the quasi-cylindrical approximation, the normalized force-balance residual can be of order unity even for arbitrarily small perturbations. Whether the predicted force reversal and cancellation persist when toroidal corrections are included remains an open question.",
+        "categories": [
+          "physics.plasm-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.48090": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.48090",
+        "title": "MIST: a unified 3D variational formulation for ideal and tearing modes with perfectly conducting and resistive walls",
+        "authors": [
+          "Arunav Kumar"
+        ],
+        "summary": "The stability of a three-dimensional plasma equilibrium to perturbations which preserve magnetic topology, as well as to those which permit magnetic reconnection, is investigated within the framework of multi-region relaxed magnetohydrodynamics (MRxMHD). By confining the ideal constraint to a discrete set of magnetic surfaces, both ideal and tearing modes are described by MRxMHD variational energy principle. A new spectral-Galerkin method is developed for solving the resulting eigenvalue problem for stepped-pressure equilibria with a fixed and free boundary plasmas. In the latter case, it is shown that each mode stabilized by an ideal wall gives rise to a growing wall mode when the wall is made thin and resistive. The short-wavelength limit of the MRxMHD energy principle is also derived, giving an interface ballooning equation. Of particular interest are points at which the magnetic fields on either side of an interface are parallel, since a perturbation can then minimize the energy associated with bending both fields. A pressure jump in unfavourable curvature can consequently drive an instability localized about such points. Both formulations are implemented in MIST (MRxMHD for Ideal Stability and Tearing modes), an end-to-end differentiable code written in JAX. For the quasi-axisymmetric stellarator QAS3 carrying a net toroidal current, good agreement with the ideal MHD code TERPSICHORE is obtained for the radial structure of the \\(2/1\\) external kink at \\(β=2.6\\%\\) and \\(4.0\\%\\). As the pressure is raised from the vacuum state at zero net toroidal current, the first instability occurs at \\(β\\simeq0.9\\%\\) and takes the form of a \\(3/1\\) displacement of the plasma boundary. With further increase in pressure, the dominant instability changes from a non-reconnecting boundary deformation to internal tearing modes which open magnetic islands at rational surfaces.",
+        "categories": [
+          "physics.plasm-ph",
+          "math-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47958": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47958",
+        "title": "A Linear Eigenmode Framework for Parallel and Perpendicular Wave Dispersion in Multispecies Plasmas with Subtracted-Kappa and Subtracted-Maxwellian Distributions",
+        "authors": [
+          "Wei Bai",
+          "Huasheng Xie"
+        ],
+        "summary": "Kinetic waves and instabilities in collisionless space plasmas are often associated with non-Maxwellian velocity distributions. We present BO-SK, a non-iterative matrix eigenvalue solver for parallel ($\\mathbf{k}\\parallel\\mathbf{B}_0$) and perpendicular ($\\mathbf{k} \\perp \\mathbf{B}_0$) wave propagation in multispecies plasmas with subtracted-Kappa (SK), subtracted-Maxwellian (SM), and mixed SK-SM distributions. Such distributions provide a means of modeling non-Maxwellian features in space and laboratory plasmas, including drifting populations and loss cones. For the SK and SM components, respectively, BO-SK uses exact rational forms of the Kappa-modified plasma dispersion functions and Padé approximations of the standard plasma dispersion function to transforms the Vlasov-Maxwell system into a linear matrix eigenvalue problem. This formulation yields multiple damped and unstable modes simultaneously, without requiring initial guesses for individual modes or iterative root searches. The accuracy and robustness of BO-SK are demonstrated through several benchmarks, including parallel Landau damping, firehose and electromagnetic ion cyclotron (EMIC) instabilities, multispecies beam instabilities, and perpendicular Bernstein waves. The BO-SK framework provides a basis for future extensions to oblique wave propagation.",
+        "categories": [
+          "physics.plasm-ph"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47936": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47936",
+        "title": "A model for turbulent magnetic reconnection",
+        "authors": [
+          "Dhrubaditya Mitra",
+          "Nobumitsu Yokoi"
+        ],
+        "summary": "We propose a model for turbulent reconnection, within the framework of magnetohydrodynamics, where the velocity field in the induction equation is incompressible, random, Gaussian, white-in-time, with spatial correlation -- the Kazantsev-Batchelor-Kraichnan ensemble. Using renormalized perturbation theory upto one loop, we find that the effective magnetic diffusivity\n  $η= η_{\\rm 0} + η_{\\rm T}$, where $η_{\\rm 0}$ is the molecular magnetic diffusivity and $η_{\\rm T}$, the turbulent magnetic diffusivity, is\n  proportional to the integral of $(d-1)$-th moment of the kinetic energy in $d$ dimensions. Hence the reconnection rate remains finite in the limit $η_{\\rm 0}\\to 0$, i.e., we obtain fast reconnection.",
+        "categories": [
+          "physics.plasm-ph",
+          "astro-ph.HE",
+          "astro-ph.SR"
+        ]
+      },
+      "matches": [],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47927": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47927",
+        "title": "Compact Self-Collimated Proton Sources from Double-Layer Plasma Driven by Multi-Petawatt Laser",
+        "authors": [
+          "Chengyu Qin",
+          "Hui Zhang",
+          "Yingzi Dai",
+          "Lue Wang",
+          "Bowen Zhang",
+          "Lianghong Yu",
+          "Yanqi Liu",
+          "Xingyan Liu",
+          "Dirui Xu",
+          "Bingnan Shi",
+          "Zongxin Zhang",
+          "Cheng Wang",
+          "Yi Xu",
+          "Xiaoyan Liang",
+          "Yuxin Leng",
+          "Baifei Shen",
+          "Liangliang Ji",
+          "Ruxin Li"
+        ],
+        "summary": "Laser-driven collimated proton acceleration is attracting growing interest for compact proton accelerators, yet simple and efficient generation of highly collimated, high-energy proton beams remains a long-standing challenge. Here, by irradiating a double-layer target consisting of a 10s um near-critical-density plasma backed by a 100 nm solid-density foil with a femtosecond petawatt laser, we directly produce an energy-selected collimated proton source with a half-divergence angle as low as 0.85 degrees, corresponding to an estimated transverse normalized emittance of 0.008 mm mrad. The collimated beam reaches up to 40 MeV with a total charge of 2.2 nC. Multidimensional kinetic simulations and theoretical calculations confirm that the relativistic electron beam confines protons primarily via the radial electric field of the transition radiation, which reaches 9 TV/m and enables ultracompact collimated proton acceleration within 10 um. Precise matching between the initial proton positions and the spatiotemporal distribution and magnitude of the rear-surface field is key to achieving adaptive optimal collimation. These findings not only fully reveal the mechanism underlying transition-radiation-mediated collimated proton acceleration, but also establish a solid foundation for future low-cost, compact laser proton accelerators.",
+        "categories": [
+          "physics.plasm-ph"
+        ]
+      },
+      "matches": [
+        {
+          "researcher_id": "hui-zhang",
+          "display_name": "Hui Zhang",
+          "author": "Hui Zhang",
+          "kind": "reliable",
+          "basis": "full_name"
+        },
+        {
+          "researcher_id": "baifei-shen",
+          "display_name": "Baifei Shen",
+          "author": "Baifei Shen",
+          "kind": "reliable",
+          "basis": "full_name"
+        },
+        {
+          "researcher_id": "liangliang-ji",
+          "display_name": "Liangliang Ji",
+          "author": "Liangliang Ji",
+          "kind": "reliable",
+          "basis": "full_name"
+        }
+      ],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
+    },
+    "2612.47827": {
+      "date": "2026-12-31",
+      "paper": {
+        "id": "2612.47827",
+        "title": "Joint WBA-LD-LCS Diagnostics of Toroidally Nonuniform Magnetic Topology and Three-Dimensional LCS Reconstruction in RFP Simulations",
+        "authors": [
+          "Shunrong Ren",
+          "Ping Zhu",
+          "Hong Li",
+          "Wentan Yan"
+        ],
+        "summary": "This study develops a joint diagnostics of the representative magnetic topologies in the nonlinear MHD simulations of reversed-field pinch (RFP) plasmas using three complementary approaches: the weighted Birkhoff average (WBA), the Lagrangian-descriptor-like metrics, and the Lagrangian coherent structures (LCS). The results show good spatial correspondence among the features of magnetic topology identified by the three methods. They jointly characterize magnetic topology at different stages of evolution from complementary perspectives: the regularity of field-line trajectories, resonant winding structures and the local redistribution of field-line helicity, and the finite-length separation structures in magnetically chaotic regions. Based on these results, a method is proposed for reconstructing three-dimensional candidate LCS using the field-line mapping from a single reference section and chain-rule relations between the mapping Jacobians. Within the numerically reliable range of mapping, the finite-time Lyapunov exponent (FTLE) fields on neighboring toroidal sections can be reconstructed from reference-section trajectory data, reducing repeated field-line tracing and enabling the construction of three-dimensional candidate LCS. The resulting framework combines complementary magnetic-topology diagnostics with multisection FTLE reconstruction and has the potential to be applied to other magnetic configurations.",
+        "categories": [
+          "physics.plasm-ph"
+        ]
+      },
+      "matches": [
+        {
+          "researcher_id": "ping-zhu",
+          "display_name": "Ping Zhu",
+          "author": "Ping Zhu",
+          "kind": "reliable",
+          "basis": "full_name"
+        }
+      ],
+      "config_digest": "c59f7306269c2b73566a638f3066c884e317c58b1e3fe5e74c65568acc021105",
+      "recipients": [
+        {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        }
+      ]
     }
   },
   "deliveries": {
@@ -174479,6 +177626,26 @@
         "attempts": 1,
         "batch_id": "f0f990b88819c894b245be8f52a812e9",
         "last_error": null
+      },
+      "2612.47927": {
+        "status": "pending",
+        "recipient": {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        "attempts": 0,
+        "batch_id": null,
+        "last_error": null
+      },
+      "2612.47827": {
+        "status": "pending",
+        "recipient": {
+          "id": "yuhanjin",
+          "email": "jinyuhan@mail.ustc.edu.cn"
+        },
+        "attempts": 0,
+        "batch_id": null,
+        "last_error": null
       }
     },
     "xuanwu": {
@@ -174680,6 +177847,26 @@
         },
         "attempts": 1,
         "batch_id": "813e556355c4dc180bb6bc82cbe99048",
+        "last_error": null
+      },
+      "2612.47927": {
+        "status": "pending",
+        "recipient": {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        "attempts": 0,
+        "batch_id": null,
+        "last_error": null
+      },
+      "2612.47827": {
+        "status": "pending",
+        "recipient": {
+          "id": "xuanwu",
+          "email": "xuanw@mail.ustc.edu.cn"
+        },
+        "attempts": 0,
+        "batch_id": null,
         "last_error": null
       }
     },
@@ -174883,6 +178070,26 @@
         "attempts": 1,
         "batch_id": "8e5a3bacf0cde1fb3b768a99649bc04d",
         "last_error": null
+      },
+      "2612.47927": {
+        "status": "pending",
+        "recipient": {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        "attempts": 0,
+        "batch_id": null,
+        "last_error": null
+      },
+      "2612.47827": {
+        "status": "pending",
+        "recipient": {
+          "id": "xiangtang",
+          "email": "xiangtang@mail.ustc.edu.cn"
+        },
+        "attempts": 0,
+        "batch_id": null,
+        "last_error": null
       }
     },
     "shifengjia": {
@@ -175085,6 +178292,26 @@
         "attempts": 1,
         "batch_id": "39952d9da63f1c49e260a9d3a6ff7151",
         "last_error": null
+      },
+      "2612.47927": {
+        "status": "pending",
+        "recipient": {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        "attempts": 0,
+        "batch_id": null,
+        "last_error": null
+      },
+      "2612.47827": {
+        "status": "pending",
+        "recipient": {
+          "id": "shifengjia",
+          "email": "jiashifeng@mail.ustc.edu.cn"
+        },
+        "attempts": 0,
+        "batch_id": null,
+        "last_error": null
       }
     },
     "haoji": {
@@ -175206,6 +178433,26 @@
         },
         "attempts": 1,
         "batch_id": "5265998f1c7ed597b622825dbee3c5be",
+        "last_error": null
+      },
+      "2612.47927": {
+        "status": "pending",
+        "recipient": {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        },
+        "attempts": 0,
+        "batch_id": null,
+        "last_error": null
+      },
+      "2612.47827": {
+        "status": "pending",
+        "recipient": {
+          "id": "haoji",
+          "email": "920123044@qq.com"
+        },
+        "attempts": 0,
+        "batch_id": null,
         "last_error": null
       }
     }

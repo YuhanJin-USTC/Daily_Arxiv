@@ -1040,6 +1040,38 @@
         "kind": "reliable",
         "basis": "full_name"
       }
+    ],
+    "2612.47927": [
+      {
+        "researcher_id": "hui-zhang",
+        "display_name": "Hui Zhang",
+        "author": "Hui Zhang",
+        "kind": "reliable",
+        "basis": "full_name"
+      },
+      {
+        "researcher_id": "baifei-shen",
+        "display_name": "Baifei Shen",
+        "author": "Baifei Shen",
+        "kind": "reliable",
+        "basis": "full_name"
+      },
+      {
+        "researcher_id": "liangliang-ji",
+        "display_name": "Liangliang Ji",
+        "author": "Liangliang Ji",
+        "kind": "reliable",
+        "basis": "full_name"
+      }
+    ],
+    "2612.47827": [
+      {
+        "researcher_id": "ping-zhu",
+        "display_name": "Ping Zhu",
+        "author": "Ping Zhu",
+        "kind": "reliable",
+        "basis": "full_name"
+      }
     ]
   }
 }
